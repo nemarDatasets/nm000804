@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads (children aged 5-6 years) during cooperative versus individual problem solving. It accompanies a methods guide to parent-child fNIRS hyperscanning data processing and analysis, and provides an example dataset of 20 dyads (40 recordings). The data are raw continuous-wave NIRx recordings converted to BIDS-NIRS (SNIRF) with template optode positions.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system at 7.8125 Hz using wavelengths of 760 and 850 nm, with 8 sources and 8 detectors per participant. Each dyad member was recorded simultaneously during a cooperative and an individual problem-solving task, with event markers stored in the headers. Recordings were converted from NIRx format to SNIRF 1.1 without filtering or resampling.",
+  "description": "Raw continuous-wave fNIRS hyperscanning recordings from 40 participants in parent-child dyads performing cooperative and individual problem-solving tasks. Data were acquired with a NIRx NIRScout system (32 channels, 760 and 850 nm, 7.8125 Hz) and converted to BIDS-NIRS with SNIRF files. The dataset accompanies a guide to processing and analyzing parent-child fNIRS hyperscanning data.",
+  "methods_description": "Continuous-wave fNIRS recorded with a NIRx Medizintechnik NIRScout 16x24 at 7.8125 Hz using 760 nm and 850 nm wavelengths, 32 channels per recording, during a parent-child problem-solving task. Raw intensity is stored in SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,15 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "cooperation"
+      "term": "cooperative problem solving"
     },
     {
-      "term": "problem solving"
+      "term": "BIDS-NIRS"
     },
     {
-      "term": "developmental neuroscience"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "192742eac35611f5db2df6abda1a3b094e2ad1f0f67c0060fa7c71f06757b20e"
+  "source_hash": "e8c7d4fba54f1c69290c056603c55eb03e12f08e45c9980707be8a00c2badc24"
 }
