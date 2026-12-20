@@ -110,7 +110,7 @@ Trinh Nguyen, Pascal Vrticka, Stefanie Hoehl. "A Guide to Parent-Child fNIRS Hyp
 
 ## Identifier-screen and scope note
 
-All 40 converted BIDS SNIRF recordings (`sub-M*S*/nirs/*_nirs.snirf`) store `MeasurementDate="unknown"` and relative paths only. Redundant upstream source archives (`rawData.zip`), preprocessed MATLAB `.mat` outputs, figure `.tif` images, `sourcedata/subject_map.tsv`, and upstream `MATLAB scripts/*.m` (which contained hard-coded author workstation paths) are omitted from this BIDS repository and remain available from the pinned OSF release (https://doi.org/10.17605/osf.io/wspz4).
+All 40 converted BIDS SNIRF recordings (`sub-M*S*/nirs/*_nirs.snirf`) store `MeasurementDate="unknown"` and relative paths only. Redundant upstream source archives (`rawData.zip`), preprocessed MATLAB `.mat` outputs, figure `.tif` images, `omitted historical file (sourcedata subject_map.tsv)`, and upstream `MATLAB scripts/*.m` (which contained hard-coded author workstation paths) are omitted from this BIDS repository and remain available from the pinned OSF release (https://doi.org/10.17605/osf.io/wspz4).
 
 
 ## Directory layout

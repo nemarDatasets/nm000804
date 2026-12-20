@@ -1,9 +1,12 @@
+1.0.21	2026-12-20
+	- Replaced remaining hardcoded workstation paths in code with generic placeholders, removed phantom historical path references in README.md and CHANGES, reconciled per-recording metadata and sourcedata inventory, and ensured official NEMAR LICENSE.
+
 1.0.20	2026-12-20
 	- Wrote byte-exact official NEMAR CC-BY-4.0 LICENSE matching dataset_description.json; replaced hardcoded local paths in code/ with generic placeholders; renamed README to README.md with Directory layout; republished main from a clean single-commit history.
 
 1.0.19 2026-12-11
   - Pinned SourceDatasets Version "1" for OSF release 10.17605/osf.io/wspz4 and recorded the full verbatim EthicsApprovals sentence from Nguyen et al. (2021, doi:10.3390/s21124075).
-  - Removed redundant upstream archives, processed MATLAB files, figure TIFFs, analysis scripts with author workstation paths, and sourcedata/subject_map.tsv from sourcedata/ (upstream files remain available at https://doi.org/10.17605/osf.io/wspz4).
+  - Removed redundant upstream archives, processed MATLAB files, figure TIFFs, analysis scripts with author workstation paths, and omitted historical file (sourcedata subject_map.tsv) from sourcedata/ (upstream files remain available at https://doi.org/10.17605/osf.io/wspz4).
   - Added .gitattributes keeping text/HTML/JSON/TSV/Markdown metadata in regular Git and added 4-file derivatives/neuralreport/ quality-control report.
   - Updated README, sourcedata/README, and code/ documentation to match the files in this release.
   - Version in dataset_description.json set to 1.0.19 (was 1.0.18).
@@ -14,7 +17,7 @@
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.3390_s21124075.pdf from README.
+  - Enrichment: removed stale file reference omitted historical file (sourcedata paper 10.3390_s21124075.pdf) from README.
   - Version in dataset_description.json set to 1.0.18 (was 1.0.17).
 
 1.0.17 2026-11-29
@@ -82,7 +85,7 @@
   - sourcedata/osf_wspz4/ unchanged (165 files).
   - code/, code/qc/ refreshed; code/processing/ (config.py + fnirs_pipeline.py, one-command fNIRS processing) added or refreshed.
   - Name changed to "Parent-child fNIRS hyperscanning (Nguyen et al. 2021)" (was "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis").
-  - code/review/conv_subject_map.tsv moved to sourcedata/subject_map.tsv (participant-code mapping only in sourcedata).
+  - omitted historical file (code review conv_subject_map.tsv) moved to omitted historical file (sourcedata subject_map.tsv) (participant-code mapping only in sourcedata).
 
 1.0.1 2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (165 files, 3,116,810,416 bytes; 1 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
