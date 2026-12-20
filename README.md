@@ -10,7 +10,7 @@ NEMAR BIDS-NIRS dataset, converted from OSF `10.17605/osf.io/wspz4` (Version 1).
 - Sessions: 0; there are no `ses-*` entities.
 - Recordings: 40 SNIRF recordings, one per subject, all with task label `task-problemsolving`.
 - Channels: 32 per recording, as specified by each `*_channels.tsv`.
-- Sampling: 7.8125 Hz for every recording, as specified by each `*_nirs.json`.
+- Sampling: 7.81 Hz (exact sidecar value 7.8125 Hz) for every recording, as specified by each `*_nirs.json`.
 - Device: NIRx Medizintechnik GmbH NIRScout 16x24; wavelengths 760 nm and 850 nm.
 - Signal: raw continuous-wave intensity preserved in SNIRF 1.1.
 - License: CC-BY-4.0. See `LICENSE`.
@@ -18,7 +18,7 @@ NEMAR BIDS-NIRS dataset, converted from OSF `10.17605/osf.io/wspz4` (Version 1).
 
 ## Per-recording metadata
 
-All 40 subjects listed in `participants.tsv` (spanning `sub-M01S1`–`sub-M24S2`) have exactly one `task-problemsolving` recording with 32 channels and a 7.8125 Hz sampling rate. There are no session directories.
+All 40 subjects listed in `participants.tsv` (spanning `sub-M01S1`–`sub-M24S2`) have exactly one `task-problemsolving` recording. Each recording's `*_channels.tsv` has exactly 32 data rows; its matching `*_nirs.json` reports `NIRSChannelCount: 32` and the exact `SamplingFrequency: 7.8125` Hz (7.81 Hz rounded to two decimals). There are no session directories.
 
 ## Source, derivatives, and code
 
