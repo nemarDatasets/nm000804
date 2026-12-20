@@ -1,4 +1,4 @@
-"""Shared helpers for the fnirs500 lane (Voyager Jobs only; stdlib only).
+"""Shared helpers for the fnirs500 lane (processing jobs only; stdlib only).
 
 - HTTP with per-host pacing, Retry-After / X-RateLimit handling, bounded retries, and a pod-local response cache
   (<PATH_TO_DATA>, gzip JSON per request) that is published to Ceph as new tar files every few minutes.
@@ -20,7 +20,7 @@ import urllib.error
 import urllib.parse
 import urllib.request
 
-UA = 'eegdash-fnirs500/0.1 (mailto:b.aristimunha@gmail.com)'
+UA = 'eegdash-fnirs500/0.1 (mailto:<EMAIL>)'
 WORK = os.environ.get('WORK_LOCAL', '<PATH_TO_DATA>')
 CACHE = os.path.join(WORK, 'cache')
 R5 = os.environ.get('R5', '<PATH_TO_DATA>')

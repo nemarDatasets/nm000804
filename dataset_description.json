@@ -15,7 +15,7 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (conversion pipeline, scripts/fnirs_bids)",
       "Version": "c23d9f42a1",
       "CodeURL": "https://github.com/nemarDatasets/nm000804/tree/main/code",
       "Description": "Conversion of the public release to BIDS-NIRS"
@@ -35,5 +35,5 @@
   "EthicsApprovals": [
     "The study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the University of Leipzig (protocol code: amendment to protocol 138/18-ek; date of approval: 9 October 2018)."
   ],
-  "Version": "1.0.21"
+  "Version": "1.0.22"
 }

@@ -1,121 +1,687 @@
 # A Guide to Parent-Child fNIRS Hyperscanning Data Analysis
 
-In short: fNIRS hyperscanning during cooperative and individual problem solving in mother-child dyads (Nguyen et al. 2021).
+NEMAR BIDS-NIRS dataset, converted from OSF 10.17605/osf.io/wspz4 (Version 1). The deposit contains raw continuous-wave fNIRS recordings for parent-child dyads performing cooperative and individual problem solving.
 
-[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.3390%2Fs21124075-blue)](https://doi.org/10.3390/s21124075)
+## Dataset facts
 
-NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
+- Subjects: 40 (`sub-M01S1` through `sub-M24S2`, with the subject labels present on disk).
+- Sessions: none; no `ses-*` entities are present.
+- Recordings: 40 SNIRF recordings, one per subject directory, with task label `problemsolving`.
+- Channels: every one of the 40 recordings has 32 channels, as counted from its `*_channels.tsv` file.
+- Sampling: every one of the 40 recordings is sampled at 7.8125 Hz, as recorded in its `*_nirs.json` sidecar.
+- Device: NIRx Medizintechnik GmbH NIRScout 16x24; wavelengths 760 nm and 850 nm.
+- Signal: raw continuous-wave intensity preserved in SNIRF 1.1.
+- License: CC-BY-4.0. See `LICENSE`.
+- Dataset version: 1.0.22.
 
-## Original description (repository metadata, shortened)
+## Per-recording metadata
 
-Online repository for data and scripts for methods article "A guide to Parent-Child fNIRS Hyperscanning Data Analysis" in
+| Subject | Channels | Sampling rate (Hz) |
+|---|---:|---:|
+| `sub-M01S1` | 32 | 7.8125 |
+| `sub-M01S2` | 32 | 7.8125 |
+| `sub-M02S1` | 32 | 7.8125 |
+| `sub-M02S2` | 32 | 7.8125 |
+| `sub-M04S1` | 32 | 7.8125 |
+| `sub-M04S2` | 32 | 7.8125 |
+| `sub-M05S1` | 32 | 7.8125 |
+| `sub-M05S2` | 32 | 7.8125 |
+| `sub-M06S1` | 32 | 7.8125 |
+| `sub-M06S2` | 32 | 7.8125 |
+| `sub-M07S1` | 32 | 7.8125 |
+| `sub-M07S2` | 32 | 7.8125 |
+| `sub-M08S1` | 32 | 7.8125 |
+| `sub-M08S2` | 32 | 7.8125 |
+| `sub-M09S1` | 32 | 7.8125 |
+| `sub-M09S2` | 32 | 7.8125 |
+| `sub-M10S1` | 32 | 7.8125 |
+| `sub-M10S2` | 32 | 7.8125 |
+| `sub-M11S1` | 32 | 7.8125 |
+| `sub-M11S2` | 32 | 7.8125 |
+| `sub-M13S1` | 32 | 7.8125 |
+| `sub-M13S2` | 32 | 7.8125 |
+| `sub-M14S1` | 32 | 7.8125 |
+| `sub-M14S2` | 32 | 7.8125 |
+| `sub-M15S1` | 32 | 7.8125 |
+| `sub-M15S2` | 32 | 7.8125 |
+| `sub-M16S1` | 32 | 7.8125 |
+| `sub-M16S2` | 32 | 7.8125 |
+| `sub-M17S1` | 32 | 7.8125 |
+| `sub-M17S2` | 32 | 7.8125 |
+| `sub-M18S1` | 32 | 7.8125 |
+| `sub-M18S2` | 32 | 7.8125 |
+| `sub-M20S1` | 32 | 7.8125 |
+| `sub-M20S2` | 32 | 7.8125 |
+| `sub-M22S1` | 32 | 7.8125 |
+| `sub-M22S2` | 32 | 7.8125 |
+| `sub-M23S1` | 32 | 7.8125 |
+| `sub-M23S2` | 32 | 7.8125 |
+| `sub-M24S1` | 32 | 7.8125 |
+| `sub-M24S2` | 32 | 7.8125 |
 
+## Source, derivatives, and code
 
-## Citation and contact
-
-Trinh Nguyen, Pascal Vrticka, Stefanie Hoehl. "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis". https://osf.io/wspz4. This deposit is a BIDS-NIRS (SNIRF 1.1) conversion of the raw continuous-wave fNIRS recordings from that release, preserving the original sample values, sampling rates, channel lists, and event markers.
-
-## Source
-
-- Repository: osf (osf:wspz4)
-- Dataset DOI: https://doi.org/10.17605/osf.io/wspz4 (Version 1) (Version 1)
-- URL: https://osf.io/wspz4
-- Creators (repository metadata): Trinh Nguyen; Pascal Vrticka; Stefanie Hoehl
-- Publication year: 2021
-- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode)
-- Associated paper: doi:10.3390/s21124075 (A Guide to Parent-Child fNIRS Hyperscanning Data Processing and Analysis) [paper link (confirmed, reverse;title)]
-
-
-## Licence and ethics status (2026-12-01)
-
-- Licence recorded for this deposit: CC-BY-4.0 (matching the Creative Commons Attribution 4.0 International licence of the pinned upstream release).
-- Ethics approvals recorded in dataset_description.json: The study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the University of Leipzig (protocol code: amendment to protocol 138/18-ek; date of approval: 9 October 2018).
-
-
-## At a glance
-
-- 40 participant(s); 40 SNIRF recording(s); task(s): problemsolving; device (sidecar): NIRx Medizintechnik GmbH NIRScout 16x24; sampling 7.8125 Hz (raw continuous-wave intensity preserved in SNIRF 1.1; details in Conversion below).
-
-## Contents of this copy
-
-- Recordings converted: 40 of 40 selected (nirx files in the release); subjects: 40; total duration: 17.543 h.
-- fNIRS recording files found by the census, by format: {'nirx': 20, 'added_from_listing': 20}. Only the nirx files were converted.
-- 20 nirx files missing from the census inventory (same name and size as another file but different content) were found in the archive listing and converted.
-- Other files in the release, not converted (file type: count, from the census inventory): {'m': 4982, 'mat': 257, 'png': 237, 'c': 115, 'mexa64': 85, 'mexmaci64': 85, 'mexw64': 79, 'mexw32': 74, '': 48, 'tex': 40, 'nii': 37, 'mesh': 35, 'p': 35, 'fig': 32, 'h': 23, 'pdf': 18, 'lut': 13, 'sfp': 13, 'exe': 8, 'bat': 7, 'sh': 7, 'jpg': 7, 'html': 7, 'mexglx': 6, 'mexmaci': 6, 'nirs': 6, 'gii': 6, 'sd': 5, 'man': 5}. They stay available from the source repository.
-- The 6 .nirs files in the release are Homer2 toolbox sample/test data inside MATLAB scripts/toolboxes.zip, not study recordings. Preprocessed data (Data/procData) and analysis scripts are not converted.
-- Tasks (BIDS task labels): problemsolving.
-- Device (census): NIRx.
-- Wavelengths (census, nm): 760; 850.
-- Signal type (census): raw CW intensity (Homer .nirs d); raw CW intensity (NIRx .wl1/.wl2).
-- BIDS channel types in the converted files (channel count over all runs): {'NIRSCWAMPLITUDE': 1280}. channels.tsv units are n/a unless the SNIRF file states a dataUnit.
-
-## Participants
-
-- participants.tsv lists the 40 converted subjects. Columns group come from the source participants.tsv or the recording file headers (40 subjects).
-- Paper text on participants (scope as stated in the paper): "We provide an example dataset of 20 dyads assessed during a cooperative versus individual problem-solving task"
-- Paper text on age (children only): "The children were 5–6 years of age (M = 5 years; 3 months;"
-- Labels are M<dyad>S<member>: dyad number and NIRx Subject folder (1 or 2) of the release; the group column is the dyad number.
-
-## Conversion
-
-- NIRx exports (.hdr + .wl1/.wl2) were written to SNIRF 1.1: channels are the S-D-Mask pairs in S-D-Key order, time = sample index / SamplingRate, events from the header marker table (or .evt file); durations are n/a.
-- Subject labels: plain source codes are kept; other source codes (names, initials, dates in folder names) are replaced by p###. The source-file -> BIDS mapping is kept by the depositor and not included.
-- No signal was filtered, resampled, cropped or rescaled. The conversion was checked by re-reading every output SNIRF and comparing samples, time vector and channel list with the source file (all equal), and by counting events independently in the source.
-- 40 of 40 converted files open with mne.io.read_raw_snirf (MNE-Python).
-- Notes from the readers: NIRx export: events from hdr; positions taken from probeInfo.mat (see Optode positions).
-
-## Optode positions
-
-- The recording files now carry 3D optode positions (SNIRF probe/sourcePos3D and detectorPos3D, millimetres) and optodes.tsv lists the same coordinates.
-- Source: the NIRStar `*_probeInfo.mat` files of the release (next to the recordings in Data/rawData/rawData.zip, MCARE_*/Subject*/MCARE_*_probeInfo.mat; fields probeInfo.probes.coords_s3 and coords_d3; the files do not name the head model). All 20 probeInfo files of the release hold the same optode coordinates (8 sources, 8 detectors), so one layout is used for every recording.
-- These are template positions of the cap layout on a standard head model written by the acquisition software. They were not digitised per participant. The probeInfo files carry no unit field; the values are centimetres (the convention of this NIRx format, as read by MNE-Python's NIRx reader, and the only reading under which the distances match the nominal values of the NIRStar headers) and are written here in millimetres. coordsystem.json says Other because the files do not state the exact template variant or coordinate frame.
-- Source-detector distances computed from these positions: 26.6-42.8 mm for the regular channels (the NIRStar headers give nominal 30 mm).
-- The 2D layout coordinates of probeInfo (coords_s2/coords_d2, unitless drawing coordinates) are not converted.
-
-## Events
-
-- 640 events over all runs, one events.tsv per run with events; trial_type is the stimulus name in the source file.
-- Condition labels found by the census (in the release files; not necessarily in events.tsv): 1; 2; 3; 5; 7.
-
-## Known gaps
-
-- each recording is one member of a parent-child dyad recorded in hyperscanning (NIRx Subject1/Subject2 folders); which member is the parent or the child is not stated in the recording files.
-- trigger codes: per the release script CARE_getTrl.m, marker 1 = collaboration and marker 2 = individual problem solving (analysed as 120 s blocks); codes 3, 5 and 7 are not documented in the release.
-- optode positions of the source NIRx probeInfo.mat files were added on 2026-11-28 (see Optode positions).
-
-## Source data, code and quality checks (version 1.0.2)
-
-- sourcedata/osf_wspz4/: upstream release manifest (`MANIFEST.tsv`) and screening log (`EXCLUDED.tsv`); the redundant upstream raw archive, processed `.mat` files, figure TIFFs, analysis scripts, and `subject_map.tsv` are omitted (available at https://doi.org/10.17605/osf.io/wspz4; see `sourcedata/README`).
-- derivatives/neuralreport/: 4-file NeuralReport quality-control summary (`dataset_description.json`, `README.md`, `summary.json`, `report.html`).
-- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 3 outlier recordings.
-
-## Paper and verification
-
-- Paper: Trinh Nguyen (first author) (2021). A Guide to Parent-Child fNIRS Hyperscanning Data Processing and Analysis. Sensors. https://doi.org/10.3390/s21124075
-- Association with this dataset: confirmed (data statement: OSF wspz4 record titled after the guide; the paper provides the example dataset / deposit ReferencesAndLinks doi:10.17605/osf.io/wspz4 and doi:1 [...]; N: 20 mother-preschool child dyads (40 people) / deposit 40 sub-* folders (20 groups of 2); task: cooperative versus individual problem solving / deposit TaskName problemsolving; device: NIRScout 16-16 shared by two interactants, 760/850, 7.81 Hz, 16 channels / deposit NIRScout 16x24, 8 src, 8 det, 16 pairs per person, 7.8125 Hz, 760/850; authors: Nguyen T., Hoehl S., Vrticka P. (Sensors 2021) / deposit Authors: Trinh Nguyen; Pascal Vrticka; Stefanie Hoehl).
-- Checked against this deposit at commit 643dbd596a19 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
-- Agrees (5): device.make (NIRx); device.wavelengths_nm (760, 850); device.sampling_rate_hz (7.81); placement.n_channels (16); participants.n (40).
-- Filled in from the paper (1): NIRSPlacementScheme = montage relative to the 10-20 system, over bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction [...] in *_nirs.json (40 files) (doi:10.3390/s21124075, page 4, paragraph 19; note: 10-20 landmarks shown on the optode map (Figure 1B); no anchor named in the text; rule: descriptive).
-- Stated by the paper, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (8): placement.regions (bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction); placement.holder (standardized EEG caps aligned to nasion and inion); placement.digitized (no); participants.age_mean (mothers_years: 37.2; children_months: 63); participants.age_sd (mothers_years: 3.51; children_months: 1.5); participants.age_range (children_years: 5, 6); participants.age_unit (years (mothers); years and months (children)); participants.population (adults (mothers), children (preschool, 5-6 years)).
-- Disagrees (3): device.model: deposit NIRScout 16x24, paper NIRScout 16-16; placement.n_sources: deposit 8, paper 16; placement.n_detectors: deposit 8, paper 16. The data were kept; see Known issues.
-- Ethics: "The study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the University of Leipzig (protocol code: amendment to protocol 138/18-ek; date of approval: 9 October 2018)." (doi:10.3390/s21124075, Institutional Review Board Statement).
-
-## Known issues
-
-- Paper/report check, device.model: the paper states NIRScout 16-16 (doi:10.3390/s21124075, page 4, paragraph 19); the deposited data show NIRScout 16x24. The data were kept as released (raw data are the reference).
-- Paper/report check, placement.n_sources: the paper states 16 (doi:10.3390/s21124075, page 4, paragraph 19); the deposited data show 8 (match note: 16 sources per system, divided between the two members of a dyad). The data were kept as released (raw data are the reference).
-- Paper/report check, placement.n_detectors: the paper states 16 (doi:10.3390/s21124075, page 4, paragraph 19); the deposited data show 8 (match note: 16 detectors per system, divided between the two members of a dyad). The data were kept as released (raw data are the reference).
-
-## Identifier-screen and scope note
-
-All 40 converted BIDS SNIRF recordings (`sub-M*S*/nirs/*_nirs.snirf`) store `MeasurementDate="unknown"` and relative paths only. Redundant upstream source archives (`rawData.zip`), preprocessed MATLAB `.mat` outputs, figure `.tif` images, `omitted historical file (sourcedata subject_map.tsv)`, and upstream `MATLAB scripts/*.m` (which contained hard-coded author workstation paths) are omitted from this BIDS repository and remain available from the pinned OSF release (https://doi.org/10.17605/osf.io/wspz4).
-
+- `sourcedata/` contains the pinned source-release manifest, screening record, source license notes, and associated paper text. No source or recording directories were deleted for this curation.
+- `derivatives/fnirs-montage/` contains montage derivative metadata and optode tables.
+- `derivatives/neuralreport/` contains the quality-control report.
+- `code/` contains conversion, processing, QC, review, and paper-match materials.
+- `participants.tsv` and `participants.json` describe the 40 subjects.
+- `CHANGES` records repository changes using tab-separated version/date headers.
 
 ## Directory layout
 
-- `sub-M01S1/` .. `sub-M24S2/` (`40` subjects): BIDS subject directories holding SNIRF recording files, sidecar JSONs, channels, events, and optode tables.
-- `participants.tsv`, `participants.json`: Participant metadata for all `40` subjects.
-- `derivatives/neuralreport/`: 4-file NeuralReport QC summary.
-- `dataset_description.json`, `CHANGES`, `LICENSE`, `README.md`: Root BIDS metadata.
+The following is an exhaustive listing of every real file and directory in this working tree, excluding Git's internal `.git/` directory. `[D]` marks a directory and `[F]` marks a file.
+
+- [F] `.gitattributes`
+- [F] `.gitignore`
+- [D] `.github`
+- [D] `.github/workflows`
+- [F] `.github/workflows/bids-validation.yml`
+- [F] `.github/workflows/pr-merge.yml`
+- [F] `.github/workflows/version-check.yml`
+- [D] `.nemar`
+- [D] `code`
+- [D] `code/conversion`
+- [D] `code/conversion/inputs`
+- [D] `code/conversion/scripts`
+- [D] `code/conversion/scripts/fnirs500`
+- [D] `code/conversion/scripts/fnirs_bids`
+- [D] `code/conversion/scripts/fnirs_bids/configs`
+- [D] `code/paper_match`
+- [D] `code/pipeline`
+- [D] `code/processing`
+- [D] `code/qc`
+- [D] `code/review`
+- [D] `code/track2`
+- [D] `derivatives`
+- [D] `derivatives/fnirs-montage`
+- [D] `derivatives/fnirs-montage/montages`
+- [D] `derivatives/fnirs-montage/sub-M01S1`
+- [D] `derivatives/fnirs-montage/sub-M01S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M01S2`
+- [D] `derivatives/fnirs-montage/sub-M01S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M02S1`
+- [D] `derivatives/fnirs-montage/sub-M02S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M02S2`
+- [D] `derivatives/fnirs-montage/sub-M02S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M04S1`
+- [D] `derivatives/fnirs-montage/sub-M04S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M04S2`
+- [D] `derivatives/fnirs-montage/sub-M04S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M05S1`
+- [D] `derivatives/fnirs-montage/sub-M05S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M05S2`
+- [D] `derivatives/fnirs-montage/sub-M05S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M06S1`
+- [D] `derivatives/fnirs-montage/sub-M06S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M06S2`
+- [D] `derivatives/fnirs-montage/sub-M06S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M07S1`
+- [D] `derivatives/fnirs-montage/sub-M07S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M07S2`
+- [D] `derivatives/fnirs-montage/sub-M07S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M08S1`
+- [D] `derivatives/fnirs-montage/sub-M08S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M08S2`
+- [D] `derivatives/fnirs-montage/sub-M08S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M09S1`
+- [D] `derivatives/fnirs-montage/sub-M09S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M09S2`
+- [D] `derivatives/fnirs-montage/sub-M09S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M10S1`
+- [D] `derivatives/fnirs-montage/sub-M10S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M10S2`
+- [D] `derivatives/fnirs-montage/sub-M10S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M11S1`
+- [D] `derivatives/fnirs-montage/sub-M11S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M11S2`
+- [D] `derivatives/fnirs-montage/sub-M11S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M13S1`
+- [D] `derivatives/fnirs-montage/sub-M13S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M13S2`
+- [D] `derivatives/fnirs-montage/sub-M13S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M14S1`
+- [D] `derivatives/fnirs-montage/sub-M14S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M14S2`
+- [D] `derivatives/fnirs-montage/sub-M14S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M15S1`
+- [D] `derivatives/fnirs-montage/sub-M15S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M15S2`
+- [D] `derivatives/fnirs-montage/sub-M15S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M16S1`
+- [D] `derivatives/fnirs-montage/sub-M16S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M16S2`
+- [D] `derivatives/fnirs-montage/sub-M16S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M17S1`
+- [D] `derivatives/fnirs-montage/sub-M17S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M17S2`
+- [D] `derivatives/fnirs-montage/sub-M17S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M18S1`
+- [D] `derivatives/fnirs-montage/sub-M18S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M18S2`
+- [D] `derivatives/fnirs-montage/sub-M18S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M20S1`
+- [D] `derivatives/fnirs-montage/sub-M20S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M20S2`
+- [D] `derivatives/fnirs-montage/sub-M20S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M22S1`
+- [D] `derivatives/fnirs-montage/sub-M22S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M22S2`
+- [D] `derivatives/fnirs-montage/sub-M22S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M23S1`
+- [D] `derivatives/fnirs-montage/sub-M23S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M23S2`
+- [D] `derivatives/fnirs-montage/sub-M23S2/nirs`
+- [D] `derivatives/fnirs-montage/sub-M24S1`
+- [D] `derivatives/fnirs-montage/sub-M24S1/nirs`
+- [D] `derivatives/fnirs-montage/sub-M24S2`
+- [D] `derivatives/fnirs-montage/sub-M24S2/nirs`
+- [D] `derivatives/neuralreport`
+- [D] `sourcedata`
+- [D] `sourcedata/osf_wspz4`
+- [D] `sourcedata/paper`
+- [D] `sub-M01S1`
+- [D] `sub-M01S1/nirs`
+- [D] `sub-M01S2`
+- [D] `sub-M01S2/nirs`
+- [D] `sub-M02S1`
+- [D] `sub-M02S1/nirs`
+- [D] `sub-M02S2`
+- [D] `sub-M02S2/nirs`
+- [D] `sub-M04S1`
+- [D] `sub-M04S1/nirs`
+- [D] `sub-M04S2`
+- [D] `sub-M04S2/nirs`
+- [D] `sub-M05S1`
+- [D] `sub-M05S1/nirs`
+- [D] `sub-M05S2`
+- [D] `sub-M05S2/nirs`
+- [D] `sub-M06S1`
+- [D] `sub-M06S1/nirs`
+- [D] `sub-M06S2`
+- [D] `sub-M06S2/nirs`
+- [D] `sub-M07S1`
+- [D] `sub-M07S1/nirs`
+- [D] `sub-M07S2`
+- [D] `sub-M07S2/nirs`
+- [D] `sub-M08S1`
+- [D] `sub-M08S1/nirs`
+- [D] `sub-M08S2`
+- [D] `sub-M08S2/nirs`
+- [D] `sub-M09S1`
+- [D] `sub-M09S1/nirs`
+- [D] `sub-M09S2`
+- [D] `sub-M09S2/nirs`
+- [D] `sub-M10S1`
+- [D] `sub-M10S1/nirs`
+- [D] `sub-M10S2`
+- [D] `sub-M10S2/nirs`
+- [D] `sub-M11S1`
+- [D] `sub-M11S1/nirs`
+- [D] `sub-M11S2`
+- [D] `sub-M11S2/nirs`
+- [D] `sub-M13S1`
+- [D] `sub-M13S1/nirs`
+- [D] `sub-M13S2`
+- [D] `sub-M13S2/nirs`
+- [D] `sub-M14S1`
+- [D] `sub-M14S1/nirs`
+- [D] `sub-M14S2`
+- [D] `sub-M14S2/nirs`
+- [D] `sub-M15S1`
+- [D] `sub-M15S1/nirs`
+- [D] `sub-M15S2`
+- [D] `sub-M15S2/nirs`
+- [D] `sub-M16S1`
+- [D] `sub-M16S1/nirs`
+- [D] `sub-M16S2`
+- [D] `sub-M16S2/nirs`
+- [D] `sub-M17S1`
+- [D] `sub-M17S1/nirs`
+- [D] `sub-M17S2`
+- [D] `sub-M17S2/nirs`
+- [D] `sub-M18S1`
+- [D] `sub-M18S1/nirs`
+- [D] `sub-M18S2`
+- [D] `sub-M18S2/nirs`
+- [D] `sub-M20S1`
+- [D] `sub-M20S1/nirs`
+- [D] `sub-M20S2`
+- [D] `sub-M20S2/nirs`
+- [D] `sub-M22S1`
+- [D] `sub-M22S1/nirs`
+- [D] `sub-M22S2`
+- [D] `sub-M22S2/nirs`
+- [D] `sub-M23S1`
+- [D] `sub-M23S1/nirs`
+- [D] `sub-M23S2`
+- [D] `sub-M23S2/nirs`
+- [D] `sub-M24S1`
+- [D] `sub-M24S1/nirs`
+- [D] `sub-M24S2`
+- [D] `sub-M24S2/nirs`
+- [F] `.bidsignore`
+- [F] `.nemar/metadata.json`
+- [F] `CHANGES`
+- [F] `LICENSE`
+- [F] `README.md`
+- [F] `code/README`
+- [F] `code/conversion/inputs/census_measure.json`
+- [F] `code/conversion/inputs/census_row.json`
+- [F] `code/conversion/inputs/plan_row.json`
+- [F] `code/conversion/reproduce.py`
+- [F] `code/conversion/requirements.txt`
+- [F] `code/conversion/run.sh`
+- [F] `code/conversion/scripts/fnirs500/census.py`
+- [F] `code/conversion/scripts/fnirs500/census_build.py`
+- [F] `code/conversion/scripts/fnirs500/census_curation.py`
+- [F] `code/conversion/scripts/fnirs500/census_fields.py`
+- [F] `code/conversion/scripts/fnirs500/census_meta.py`
+- [F] `code/conversion/scripts/fnirs500/census_positions.py`
+- [F] `code/conversion/scripts/fnirs500/classify.py`
+- [F] `code/conversion/scripts/fnirs500/common.py`
+- [F] `code/conversion/scripts/fnirs500/containers_report.py`
+- [F] `code/conversion/scripts/fnirs500/download.py`
+- [F] `code/conversion/scripts/fnirs500/figshare_details.py`
+- [F] `code/conversion/scripts/fnirs500/harvest_sources.py`
+- [F] `code/conversion/scripts/fnirs500/literature500.py`
+- [F] `code/conversion/scripts/fnirs500/manifest.py`
+- [F] `code/conversion/scripts/fnirs500/merge_extra.py`
+- [F] `code/conversion/scripts/fnirs500/next_wave.py`
+- [F] `code/conversion/scripts/fnirs500/open_containers.py`
+- [F] `code/conversion/scripts/fnirs500/osf_children.py`
+- [F] `code/conversion/scripts/fnirs500/papers_collect.py`
+- [F] `code/conversion/scripts/fnirs500/papers_exa.py`
+- [F] `code/conversion/scripts/fnirs500/papers_extract.py`
+- [F] `code/conversion/scripts/fnirs500/papers_lib.py`
+- [F] `code/conversion/scripts/fnirs500/papers_link.py`
+- [F] `code/conversion/scripts/fnirs500/report.py`
+- [F] `code/conversion/scripts/fnirs500/resolve_urls.py`
+- [F] `code/conversion/scripts/fnirs500/verify.py`
+- [F] `code/conversion/scripts/fnirs500/zenodo_harvest.py`
+- [F] `code/conversion/scripts/fnirs500/zenodo_probe.py`
+- [F] `code/conversion/scripts/fnirs500/zenodo_report.py`
+- [F] `code/conversion/scripts/fnirs_bids/__init__.py`
+- [F] `code/conversion/scripts/fnirs_bids/bids_writer.py`
+- [F] `code/conversion/scripts/fnirs_bids/configs/osf_wspz4.json`
+- [F] `code/conversion/scripts/fnirs_bids/convert.py`
+- [F] `code/conversion/scripts/fnirs_bids/dataset_text.py`
+- [F] `code/conversion/scripts/fnirs_bids/gate.py`
+- [F] `code/conversion/scripts/fnirs_bids/model.py`
+- [F] `code/conversion/scripts/fnirs_bids/packet.py`
+- [F] `code/conversion/scripts/fnirs_bids/privacy.py`
+- [F] `code/conversion/scripts/fnirs_bids/readers.py`
+- [F] `code/conversion/scripts/fnirs_bids/readers_table.py`
+- [F] `code/conversion/scripts/fnirs_bids/readers_vendor.py`
+- [F] `code/conversion/scripts/fnirs_bids/snirf_io.py`
+- [F] `code/conversion/scripts/fnirs_bids/stage.py`
+- [F] `code/paper_match/MATCH.md`
+- [F] `code/paper_match/match.json`
+- [F] `code/pipeline/convert_gate.sh`
+- [F] `code/pipeline/enrich.py`
+- [F] `code/pipeline/enrich_paper.py`
+- [F] `code/pipeline/fnirs_datescan.py`
+- [F] `code/pipeline/fnirs_deposit.sh`
+- [F] `code/pipeline/loadcheck.py`
+- [F] `code/pipeline/qc.py`
+- [F] `code/pipeline/runner.sh`
+- [F] `code/processing/README`
+- [F] `code/processing/config.py`
+- [F] `code/processing/fnirs_pipeline.py`
+- [F] `code/qc/README`
+- [F] `code/qc/channels.json`
+- [F] `code/qc/recordings.tsv`
+- [F] `code/qc/units.json`
+- [F] `code/review/GATE.txt`
+- [F] `code/review/REVIEW_PASS.txt`
+- [F] `code/review/VERIFY_OK.txt`
+- [F] `code/review/conv_conversion_report.json`
+- [F] `code/review/conv_gate_report.json`
+- [F] `code/review/conv_validator.json`
+- [F] `code/review/loadcheck.json`
+- [F] `code/review/osf_wspz4.md`
+- [F] `code/review/packets__osf_wspz4.md`
+- [F] `code/summary.json`
+- [F] `code/track2/wave_ab.json`
+- [F] `code/track2/wave_dce.json`
+- [F] `dataset_description.json`
+- [F] `derivatives/fnirs-montage/README.md`
+- [F] `derivatives/fnirs-montage/dataset_description.json`
+- [F] `derivatives/fnirs-montage/montage_recordings.tsv`
+- [F] `derivatives/fnirs-montage/montages.tsv`
+- [F] `derivatives/fnirs-montage/montages/channels.json`
+- [F] `derivatives/fnirs-montage/montages/m0146e8b48445a619_channels.tsv`
+- [F] `derivatives/fnirs-montage/montages/m0146e8b48445a619_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M01S2/nirs/sub-M01S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M01S2/nirs/sub-M01S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M02S1/nirs/sub-M02S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M02S1/nirs/sub-M02S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M02S2/nirs/sub-M02S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M02S2/nirs/sub-M02S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M04S1/nirs/sub-M04S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M04S1/nirs/sub-M04S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M04S2/nirs/sub-M04S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M04S2/nirs/sub-M04S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M05S1/nirs/sub-M05S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M05S1/nirs/sub-M05S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M05S2/nirs/sub-M05S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M05S2/nirs/sub-M05S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M06S1/nirs/sub-M06S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M06S1/nirs/sub-M06S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M06S2/nirs/sub-M06S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M06S2/nirs/sub-M06S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M07S1/nirs/sub-M07S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M07S1/nirs/sub-M07S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M07S2/nirs/sub-M07S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M07S2/nirs/sub-M07S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M08S1/nirs/sub-M08S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M08S1/nirs/sub-M08S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M08S2/nirs/sub-M08S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M08S2/nirs/sub-M08S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M09S1/nirs/sub-M09S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M09S1/nirs/sub-M09S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M09S2/nirs/sub-M09S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M09S2/nirs/sub-M09S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M10S1/nirs/sub-M10S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M10S1/nirs/sub-M10S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M10S2/nirs/sub-M10S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M10S2/nirs/sub-M10S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M11S1/nirs/sub-M11S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M11S1/nirs/sub-M11S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M11S2/nirs/sub-M11S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M11S2/nirs/sub-M11S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M13S1/nirs/sub-M13S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M13S1/nirs/sub-M13S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M13S2/nirs/sub-M13S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M13S2/nirs/sub-M13S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M14S1/nirs/sub-M14S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M14S1/nirs/sub-M14S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M14S2/nirs/sub-M14S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M14S2/nirs/sub-M14S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M15S1/nirs/sub-M15S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M15S1/nirs/sub-M15S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M15S2/nirs/sub-M15S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M15S2/nirs/sub-M15S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M16S1/nirs/sub-M16S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M16S1/nirs/sub-M16S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M16S2/nirs/sub-M16S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M16S2/nirs/sub-M16S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M17S1/nirs/sub-M17S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M17S1/nirs/sub-M17S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M17S2/nirs/sub-M17S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M17S2/nirs/sub-M17S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M18S1/nirs/sub-M18S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M18S1/nirs/sub-M18S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M18S2/nirs/sub-M18S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M18S2/nirs/sub-M18S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M20S1/nirs/sub-M20S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M20S1/nirs/sub-M20S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M20S2/nirs/sub-M20S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M20S2/nirs/sub-M20S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M22S1/nirs/sub-M22S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M22S1/nirs/sub-M22S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M22S2/nirs/sub-M22S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M22S2/nirs/sub-M22S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M23S1/nirs/sub-M23S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M23S1/nirs/sub-M23S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M23S2/nirs/sub-M23S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M23S2/nirs/sub-M23S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M24S1/nirs/sub-M24S1_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M24S1/nirs/sub-M24S1_space-fsaverage_optodes.tsv`
+- [F] `derivatives/fnirs-montage/sub-M24S2/nirs/sub-M24S2_space-fsaverage_coordsystem.json`
+- [F] `derivatives/fnirs-montage/sub-M24S2/nirs/sub-M24S2_space-fsaverage_optodes.tsv`
+- [F] `derivatives/neuralreport/README.md`
+- [F] `derivatives/neuralreport/dataset_description.json`
+- [F] `derivatives/neuralreport/report.html`
+- [F] `derivatives/neuralreport/summary.json`
+- [F] `participants.json`
+- [F] `participants.tsv`
+- [F] `sourcedata/LICENCE-source.txt`
+- [F] `sourcedata/README`
+- [F] `sourcedata/osf_wspz4/EXCLUDED.tsv`
+- [F] `sourcedata/osf_wspz4/MANIFEST.tsv`
+- [F] `sourcedata/paper/10.3390_s21124075.txt`
+- [F] `sourcedata/paper/LICENSE.txt`
+- [F] `sub-M01S1/nirs/sub-M01S1_coordsystem.json`
+- [F] `sub-M01S1/nirs/sub-M01S1_optodes.tsv`
+- [F] `sub-M01S1/nirs/sub-M01S1_task-problemsolving_channels.tsv`
+- [F] `sub-M01S1/nirs/sub-M01S1_task-problemsolving_events.tsv`
+- [F] `sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.json`
+- [F] `sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M01S2/nirs/sub-M01S2_coordsystem.json`
+- [F] `sub-M01S2/nirs/sub-M01S2_optodes.tsv`
+- [F] `sub-M01S2/nirs/sub-M01S2_task-problemsolving_channels.tsv`
+- [F] `sub-M01S2/nirs/sub-M01S2_task-problemsolving_events.tsv`
+- [F] `sub-M01S2/nirs/sub-M01S2_task-problemsolving_nirs.json`
+- [F] `sub-M01S2/nirs/sub-M01S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M02S1/nirs/sub-M02S1_coordsystem.json`
+- [F] `sub-M02S1/nirs/sub-M02S1_optodes.tsv`
+- [F] `sub-M02S1/nirs/sub-M02S1_task-problemsolving_channels.tsv`
+- [F] `sub-M02S1/nirs/sub-M02S1_task-problemsolving_events.tsv`
+- [F] `sub-M02S1/nirs/sub-M02S1_task-problemsolving_nirs.json`
+- [F] `sub-M02S1/nirs/sub-M02S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M02S2/nirs/sub-M02S2_coordsystem.json`
+- [F] `sub-M02S2/nirs/sub-M02S2_optodes.tsv`
+- [F] `sub-M02S2/nirs/sub-M02S2_task-problemsolving_channels.tsv`
+- [F] `sub-M02S2/nirs/sub-M02S2_task-problemsolving_events.tsv`
+- [F] `sub-M02S2/nirs/sub-M02S2_task-problemsolving_nirs.json`
+- [F] `sub-M02S2/nirs/sub-M02S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M04S1/nirs/sub-M04S1_coordsystem.json`
+- [F] `sub-M04S1/nirs/sub-M04S1_optodes.tsv`
+- [F] `sub-M04S1/nirs/sub-M04S1_task-problemsolving_channels.tsv`
+- [F] `sub-M04S1/nirs/sub-M04S1_task-problemsolving_events.tsv`
+- [F] `sub-M04S1/nirs/sub-M04S1_task-problemsolving_nirs.json`
+- [F] `sub-M04S1/nirs/sub-M04S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M04S2/nirs/sub-M04S2_coordsystem.json`
+- [F] `sub-M04S2/nirs/sub-M04S2_optodes.tsv`
+- [F] `sub-M04S2/nirs/sub-M04S2_task-problemsolving_channels.tsv`
+- [F] `sub-M04S2/nirs/sub-M04S2_task-problemsolving_events.tsv`
+- [F] `sub-M04S2/nirs/sub-M04S2_task-problemsolving_nirs.json`
+- [F] `sub-M04S2/nirs/sub-M04S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M05S1/nirs/sub-M05S1_coordsystem.json`
+- [F] `sub-M05S1/nirs/sub-M05S1_optodes.tsv`
+- [F] `sub-M05S1/nirs/sub-M05S1_task-problemsolving_channels.tsv`
+- [F] `sub-M05S1/nirs/sub-M05S1_task-problemsolving_events.tsv`
+- [F] `sub-M05S1/nirs/sub-M05S1_task-problemsolving_nirs.json`
+- [F] `sub-M05S1/nirs/sub-M05S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M05S2/nirs/sub-M05S2_coordsystem.json`
+- [F] `sub-M05S2/nirs/sub-M05S2_optodes.tsv`
+- [F] `sub-M05S2/nirs/sub-M05S2_task-problemsolving_channels.tsv`
+- [F] `sub-M05S2/nirs/sub-M05S2_task-problemsolving_events.tsv`
+- [F] `sub-M05S2/nirs/sub-M05S2_task-problemsolving_nirs.json`
+- [F] `sub-M05S2/nirs/sub-M05S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M06S1/nirs/sub-M06S1_coordsystem.json`
+- [F] `sub-M06S1/nirs/sub-M06S1_optodes.tsv`
+- [F] `sub-M06S1/nirs/sub-M06S1_task-problemsolving_channels.tsv`
+- [F] `sub-M06S1/nirs/sub-M06S1_task-problemsolving_events.tsv`
+- [F] `sub-M06S1/nirs/sub-M06S1_task-problemsolving_nirs.json`
+- [F] `sub-M06S1/nirs/sub-M06S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M06S2/nirs/sub-M06S2_coordsystem.json`
+- [F] `sub-M06S2/nirs/sub-M06S2_optodes.tsv`
+- [F] `sub-M06S2/nirs/sub-M06S2_task-problemsolving_channels.tsv`
+- [F] `sub-M06S2/nirs/sub-M06S2_task-problemsolving_events.tsv`
+- [F] `sub-M06S2/nirs/sub-M06S2_task-problemsolving_nirs.json`
+- [F] `sub-M06S2/nirs/sub-M06S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M07S1/nirs/sub-M07S1_coordsystem.json`
+- [F] `sub-M07S1/nirs/sub-M07S1_optodes.tsv`
+- [F] `sub-M07S1/nirs/sub-M07S1_task-problemsolving_channels.tsv`
+- [F] `sub-M07S1/nirs/sub-M07S1_task-problemsolving_events.tsv`
+- [F] `sub-M07S1/nirs/sub-M07S1_task-problemsolving_nirs.json`
+- [F] `sub-M07S1/nirs/sub-M07S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M07S2/nirs/sub-M07S2_coordsystem.json`
+- [F] `sub-M07S2/nirs/sub-M07S2_optodes.tsv`
+- [F] `sub-M07S2/nirs/sub-M07S2_task-problemsolving_channels.tsv`
+- [F] `sub-M07S2/nirs/sub-M07S2_task-problemsolving_events.tsv`
+- [F] `sub-M07S2/nirs/sub-M07S2_task-problemsolving_nirs.json`
+- [F] `sub-M07S2/nirs/sub-M07S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M08S1/nirs/sub-M08S1_coordsystem.json`
+- [F] `sub-M08S1/nirs/sub-M08S1_optodes.tsv`
+- [F] `sub-M08S1/nirs/sub-M08S1_task-problemsolving_channels.tsv`
+- [F] `sub-M08S1/nirs/sub-M08S1_task-problemsolving_events.tsv`
+- [F] `sub-M08S1/nirs/sub-M08S1_task-problemsolving_nirs.json`
+- [F] `sub-M08S1/nirs/sub-M08S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M08S2/nirs/sub-M08S2_coordsystem.json`
+- [F] `sub-M08S2/nirs/sub-M08S2_optodes.tsv`
+- [F] `sub-M08S2/nirs/sub-M08S2_task-problemsolving_channels.tsv`
+- [F] `sub-M08S2/nirs/sub-M08S2_task-problemsolving_events.tsv`
+- [F] `sub-M08S2/nirs/sub-M08S2_task-problemsolving_nirs.json`
+- [F] `sub-M08S2/nirs/sub-M08S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M09S1/nirs/sub-M09S1_coordsystem.json`
+- [F] `sub-M09S1/nirs/sub-M09S1_optodes.tsv`
+- [F] `sub-M09S1/nirs/sub-M09S1_task-problemsolving_channels.tsv`
+- [F] `sub-M09S1/nirs/sub-M09S1_task-problemsolving_events.tsv`
+- [F] `sub-M09S1/nirs/sub-M09S1_task-problemsolving_nirs.json`
+- [F] `sub-M09S1/nirs/sub-M09S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M09S2/nirs/sub-M09S2_coordsystem.json`
+- [F] `sub-M09S2/nirs/sub-M09S2_optodes.tsv`
+- [F] `sub-M09S2/nirs/sub-M09S2_task-problemsolving_channels.tsv`
+- [F] `sub-M09S2/nirs/sub-M09S2_task-problemsolving_events.tsv`
+- [F] `sub-M09S2/nirs/sub-M09S2_task-problemsolving_nirs.json`
+- [F] `sub-M09S2/nirs/sub-M09S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M10S1/nirs/sub-M10S1_coordsystem.json`
+- [F] `sub-M10S1/nirs/sub-M10S1_optodes.tsv`
+- [F] `sub-M10S1/nirs/sub-M10S1_task-problemsolving_channels.tsv`
+- [F] `sub-M10S1/nirs/sub-M10S1_task-problemsolving_events.tsv`
+- [F] `sub-M10S1/nirs/sub-M10S1_task-problemsolving_nirs.json`
+- [F] `sub-M10S1/nirs/sub-M10S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M10S2/nirs/sub-M10S2_coordsystem.json`
+- [F] `sub-M10S2/nirs/sub-M10S2_optodes.tsv`
+- [F] `sub-M10S2/nirs/sub-M10S2_task-problemsolving_channels.tsv`
+- [F] `sub-M10S2/nirs/sub-M10S2_task-problemsolving_events.tsv`
+- [F] `sub-M10S2/nirs/sub-M10S2_task-problemsolving_nirs.json`
+- [F] `sub-M10S2/nirs/sub-M10S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M11S1/nirs/sub-M11S1_coordsystem.json`
+- [F] `sub-M11S1/nirs/sub-M11S1_optodes.tsv`
+- [F] `sub-M11S1/nirs/sub-M11S1_task-problemsolving_channels.tsv`
+- [F] `sub-M11S1/nirs/sub-M11S1_task-problemsolving_events.tsv`
+- [F] `sub-M11S1/nirs/sub-M11S1_task-problemsolving_nirs.json`
+- [F] `sub-M11S1/nirs/sub-M11S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M11S2/nirs/sub-M11S2_coordsystem.json`
+- [F] `sub-M11S2/nirs/sub-M11S2_optodes.tsv`
+- [F] `sub-M11S2/nirs/sub-M11S2_task-problemsolving_channels.tsv`
+- [F] `sub-M11S2/nirs/sub-M11S2_task-problemsolving_events.tsv`
+- [F] `sub-M11S2/nirs/sub-M11S2_task-problemsolving_nirs.json`
+- [F] `sub-M11S2/nirs/sub-M11S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M13S1/nirs/sub-M13S1_coordsystem.json`
+- [F] `sub-M13S1/nirs/sub-M13S1_optodes.tsv`
+- [F] `sub-M13S1/nirs/sub-M13S1_task-problemsolving_channels.tsv`
+- [F] `sub-M13S1/nirs/sub-M13S1_task-problemsolving_events.tsv`
+- [F] `sub-M13S1/nirs/sub-M13S1_task-problemsolving_nirs.json`
+- [F] `sub-M13S1/nirs/sub-M13S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M13S2/nirs/sub-M13S2_coordsystem.json`
+- [F] `sub-M13S2/nirs/sub-M13S2_optodes.tsv`
+- [F] `sub-M13S2/nirs/sub-M13S2_task-problemsolving_channels.tsv`
+- [F] `sub-M13S2/nirs/sub-M13S2_task-problemsolving_events.tsv`
+- [F] `sub-M13S2/nirs/sub-M13S2_task-problemsolving_nirs.json`
+- [F] `sub-M13S2/nirs/sub-M13S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M14S1/nirs/sub-M14S1_coordsystem.json`
+- [F] `sub-M14S1/nirs/sub-M14S1_optodes.tsv`
+- [F] `sub-M14S1/nirs/sub-M14S1_task-problemsolving_channels.tsv`
+- [F] `sub-M14S1/nirs/sub-M14S1_task-problemsolving_events.tsv`
+- [F] `sub-M14S1/nirs/sub-M14S1_task-problemsolving_nirs.json`
+- [F] `sub-M14S1/nirs/sub-M14S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M14S2/nirs/sub-M14S2_coordsystem.json`
+- [F] `sub-M14S2/nirs/sub-M14S2_optodes.tsv`
+- [F] `sub-M14S2/nirs/sub-M14S2_task-problemsolving_channels.tsv`
+- [F] `sub-M14S2/nirs/sub-M14S2_task-problemsolving_events.tsv`
+- [F] `sub-M14S2/nirs/sub-M14S2_task-problemsolving_nirs.json`
+- [F] `sub-M14S2/nirs/sub-M14S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M15S1/nirs/sub-M15S1_coordsystem.json`
+- [F] `sub-M15S1/nirs/sub-M15S1_optodes.tsv`
+- [F] `sub-M15S1/nirs/sub-M15S1_task-problemsolving_channels.tsv`
+- [F] `sub-M15S1/nirs/sub-M15S1_task-problemsolving_events.tsv`
+- [F] `sub-M15S1/nirs/sub-M15S1_task-problemsolving_nirs.json`
+- [F] `sub-M15S1/nirs/sub-M15S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M15S2/nirs/sub-M15S2_coordsystem.json`
+- [F] `sub-M15S2/nirs/sub-M15S2_optodes.tsv`
+- [F] `sub-M15S2/nirs/sub-M15S2_task-problemsolving_channels.tsv`
+- [F] `sub-M15S2/nirs/sub-M15S2_task-problemsolving_events.tsv`
+- [F] `sub-M15S2/nirs/sub-M15S2_task-problemsolving_nirs.json`
+- [F] `sub-M15S2/nirs/sub-M15S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M16S1/nirs/sub-M16S1_coordsystem.json`
+- [F] `sub-M16S1/nirs/sub-M16S1_optodes.tsv`
+- [F] `sub-M16S1/nirs/sub-M16S1_task-problemsolving_channels.tsv`
+- [F] `sub-M16S1/nirs/sub-M16S1_task-problemsolving_events.tsv`
+- [F] `sub-M16S1/nirs/sub-M16S1_task-problemsolving_nirs.json`
+- [F] `sub-M16S1/nirs/sub-M16S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M16S2/nirs/sub-M16S2_coordsystem.json`
+- [F] `sub-M16S2/nirs/sub-M16S2_optodes.tsv`
+- [F] `sub-M16S2/nirs/sub-M16S2_task-problemsolving_channels.tsv`
+- [F] `sub-M16S2/nirs/sub-M16S2_task-problemsolving_events.tsv`
+- [F] `sub-M16S2/nirs/sub-M16S2_task-problemsolving_nirs.json`
+- [F] `sub-M16S2/nirs/sub-M16S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M17S1/nirs/sub-M17S1_coordsystem.json`
+- [F] `sub-M17S1/nirs/sub-M17S1_optodes.tsv`
+- [F] `sub-M17S1/nirs/sub-M17S1_task-problemsolving_channels.tsv`
+- [F] `sub-M17S1/nirs/sub-M17S1_task-problemsolving_events.tsv`
+- [F] `sub-M17S1/nirs/sub-M17S1_task-problemsolving_nirs.json`
+- [F] `sub-M17S1/nirs/sub-M17S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M17S2/nirs/sub-M17S2_coordsystem.json`
+- [F] `sub-M17S2/nirs/sub-M17S2_optodes.tsv`
+- [F] `sub-M17S2/nirs/sub-M17S2_task-problemsolving_channels.tsv`
+- [F] `sub-M17S2/nirs/sub-M17S2_task-problemsolving_events.tsv`
+- [F] `sub-M17S2/nirs/sub-M17S2_task-problemsolving_nirs.json`
+- [F] `sub-M17S2/nirs/sub-M17S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M18S1/nirs/sub-M18S1_coordsystem.json`
+- [F] `sub-M18S1/nirs/sub-M18S1_optodes.tsv`
+- [F] `sub-M18S1/nirs/sub-M18S1_task-problemsolving_channels.tsv`
+- [F] `sub-M18S1/nirs/sub-M18S1_task-problemsolving_events.tsv`
+- [F] `sub-M18S1/nirs/sub-M18S1_task-problemsolving_nirs.json`
+- [F] `sub-M18S1/nirs/sub-M18S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M18S2/nirs/sub-M18S2_coordsystem.json`
+- [F] `sub-M18S2/nirs/sub-M18S2_optodes.tsv`
+- [F] `sub-M18S2/nirs/sub-M18S2_task-problemsolving_channels.tsv`
+- [F] `sub-M18S2/nirs/sub-M18S2_task-problemsolving_events.tsv`
+- [F] `sub-M18S2/nirs/sub-M18S2_task-problemsolving_nirs.json`
+- [F] `sub-M18S2/nirs/sub-M18S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M20S1/nirs/sub-M20S1_coordsystem.json`
+- [F] `sub-M20S1/nirs/sub-M20S1_optodes.tsv`
+- [F] `sub-M20S1/nirs/sub-M20S1_task-problemsolving_channels.tsv`
+- [F] `sub-M20S1/nirs/sub-M20S1_task-problemsolving_events.tsv`
+- [F] `sub-M20S1/nirs/sub-M20S1_task-problemsolving_nirs.json`
+- [F] `sub-M20S1/nirs/sub-M20S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M20S2/nirs/sub-M20S2_coordsystem.json`
+- [F] `sub-M20S2/nirs/sub-M20S2_optodes.tsv`
+- [F] `sub-M20S2/nirs/sub-M20S2_task-problemsolving_channels.tsv`
+- [F] `sub-M20S2/nirs/sub-M20S2_task-problemsolving_events.tsv`
+- [F] `sub-M20S2/nirs/sub-M20S2_task-problemsolving_nirs.json`
+- [F] `sub-M20S2/nirs/sub-M20S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M22S1/nirs/sub-M22S1_coordsystem.json`
+- [F] `sub-M22S1/nirs/sub-M22S1_optodes.tsv`
+- [F] `sub-M22S1/nirs/sub-M22S1_task-problemsolving_channels.tsv`
+- [F] `sub-M22S1/nirs/sub-M22S1_task-problemsolving_events.tsv`
+- [F] `sub-M22S1/nirs/sub-M22S1_task-problemsolving_nirs.json`
+- [F] `sub-M22S1/nirs/sub-M22S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M22S2/nirs/sub-M22S2_coordsystem.json`
+- [F] `sub-M22S2/nirs/sub-M22S2_optodes.tsv`
+- [F] `sub-M22S2/nirs/sub-M22S2_task-problemsolving_channels.tsv`
+- [F] `sub-M22S2/nirs/sub-M22S2_task-problemsolving_events.tsv`
+- [F] `sub-M22S2/nirs/sub-M22S2_task-problemsolving_nirs.json`
+- [F] `sub-M22S2/nirs/sub-M22S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M23S1/nirs/sub-M23S1_coordsystem.json`
+- [F] `sub-M23S1/nirs/sub-M23S1_optodes.tsv`
+- [F] `sub-M23S1/nirs/sub-M23S1_task-problemsolving_channels.tsv`
+- [F] `sub-M23S1/nirs/sub-M23S1_task-problemsolving_events.tsv`
+- [F] `sub-M23S1/nirs/sub-M23S1_task-problemsolving_nirs.json`
+- [F] `sub-M23S1/nirs/sub-M23S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M23S2/nirs/sub-M23S2_coordsystem.json`
+- [F] `sub-M23S2/nirs/sub-M23S2_optodes.tsv`
+- [F] `sub-M23S2/nirs/sub-M23S2_task-problemsolving_channels.tsv`
+- [F] `sub-M23S2/nirs/sub-M23S2_task-problemsolving_events.tsv`
+- [F] `sub-M23S2/nirs/sub-M23S2_task-problemsolving_nirs.json`
+- [F] `sub-M23S2/nirs/sub-M23S2_task-problemsolving_nirs.snirf`
+- [F] `sub-M24S1/nirs/sub-M24S1_coordsystem.json`
+- [F] `sub-M24S1/nirs/sub-M24S1_optodes.tsv`
+- [F] `sub-M24S1/nirs/sub-M24S1_task-problemsolving_channels.tsv`
+- [F] `sub-M24S1/nirs/sub-M24S1_task-problemsolving_events.tsv`
+- [F] `sub-M24S1/nirs/sub-M24S1_task-problemsolving_nirs.json`
+- [F] `sub-M24S1/nirs/sub-M24S1_task-problemsolving_nirs.snirf`
+- [F] `sub-M24S2/nirs/sub-M24S2_coordsystem.json`
+- [F] `sub-M24S2/nirs/sub-M24S2_optodes.tsv`
+- [F] `sub-M24S2/nirs/sub-M24S2_task-problemsolving_channels.tsv`
+- [F] `sub-M24S2/nirs/sub-M24S2_task-problemsolving_events.tsv`
+- [F] `sub-M24S2/nirs/sub-M24S2_task-problemsolving_nirs.json`
+- [F] `sub-M24S2/nirs/sub-M24S2_task-problemsolving_nirs.snirf`
+- [F] `task-problemsolving_events.json`

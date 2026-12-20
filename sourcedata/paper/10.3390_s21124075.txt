@@ -1,7 +1,7 @@
 # Plain text of the paper: Trinh Nguyen (first author) (2021). A Guide to Parent-Child fNIRS Hyperscanning Data Processing and Analysis. Sensors. https://doi.org/10.3390/s21124075
 # Source of this copy: https://pmc-oa-opendata.s3.amazonaws.com/PMC8231828.1/PMC8231828.1.pdf (publishedVersion (PMC)), retrieved 2026-11-08T15:27:39Z; source sha256 863105d84045f899aa72626ff45738f3ddf15d88a2cb6a2f8e00df1f7fcb1d13.
 # Licence of this copy: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-# Converted to plain text by the facts lane (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
+# Converted to plain text by the facts workflow (pypdf 6.21.4). Spans that the privacy screen of this deposit flags (dates, e-mail addresses, phone numbers, identifier labels, pseudonymised codes) are replaced by "[screened]"; the text is otherwise as extracted.
 
 --- page 1 ---
 

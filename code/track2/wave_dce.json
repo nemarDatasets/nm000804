@@ -64,7 +64,7 @@
    },
    "rule": "additions only, the rules of the first wave DCE commit; only payload kinds that this record does not list as added (payloads_added of the first commit and of every earlier follow-up entry); a kind already added is refused, never added again or overwritten",
    "wave": "DCE2",
-   "written_by": "fnirs_bids.track2_dce build-dce --followup (private NEMAR enrichment, Track 2 wave DCE follow-up)"
+   "written_by": "fnirs_bids.track2_dce build-dce --followup (NEMAR enrichment, Track 2 wave DCE follow-up)"
   }
  ],
  "inputs": {
@@ -195,5 +195,5 @@
   }
  },
  "rule": "additions only: new text files under derivatives/fnirs-montage/; Levels added to existing events.json files where the column had no Levels or a code was missing; participants.tsv columns added or n/a cells filled, descriptions added to participants.json; no existing key, value or cell changed; every payload checked for base drift against the live main this commit is built on",
- "written_by": "fnirs_bids.track2_dce build-dce (private NEMAR enrichment, Track 2 wave DCE)"
+ "written_by": "fnirs_bids.track2_dce build-dce (NEMAR enrichment, Track 2 wave DCE)"
 }
