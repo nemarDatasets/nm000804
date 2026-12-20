@@ -35,28 +35,28 @@ The layout below lists every repository root item and uses patterns only for the
 
 ### Root
 
-The root files are `.bidsignore`, `.gitattributes`, `.gitignore`, `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.json`, `participants.tsv`, and `task-problemsolving_events.json`. The root directories are `.github/`, `.nemar/`, `code/`, `derivatives/`, `sourcedata/`, and the 40 `sub-*/` subject directories.
+The root files are `.bidsignore`, `.gitattributes`, `.gitignore`, `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.json`, `participants.tsv`, and `task-problemsolving_events.json`. The root directories are `.github/`, `.nemar/`, `code/`, `derivatives/`, `sourcedata/`, and the 40 subject directories named by their `sub-M..S..` identifiers.
 
 ### Raw recordings
 
-Each of the 40 subjects listed in `participants.tsv` has one `sub-*/nirs/` directory containing:
+Each of the 40 subjects listed in `participants.tsv` has one subject-specific `nirs/` directory; for example, `sub-M01S1/nirs/` contains:
 
 ```text
-sub-*/nirs/*_coordsystem.json
-sub-*/nirs/*_optodes.tsv
-sub-*/nirs/*_task-problemsolving_channels.tsv
-sub-*/nirs/*_task-problemsolving_events.tsv
-sub-*/nirs/*_task-problemsolving_nirs.json
-sub-*/nirs/*_task-problemsolving_nirs.snirf
+sub-M01S1/nirs/sub-M01S1_coordsystem.json
+sub-M01S1/nirs/sub-M01S1_optodes.tsv
+sub-M01S1/nirs/sub-M01S1_task-problemsolving_channels.tsv
+sub-M01S1/nirs/sub-M01S1_task-problemsolving_events.tsv
+sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.json
+sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.snirf
 ```
 
 ### Derivatives
 
-`derivatives/fnirs-montage/` contains the exact root files `README.md`, `dataset_description.json`, `montage_recordings.tsv`, and `montages.tsv`, plus `montages/` and one `sub-*/nirs/` directory per subject. `montages/` contains `channels.json`, `m0146e8b48445a619_channels.tsv`, and `m0146e8b48445a619_optodes.tsv`. Each subject derivative directory contains:
+`derivatives/fnirs-montage/` contains the exact root files `README.md`, `dataset_description.json`, `montage_recordings.tsv`, and `montages.tsv`, plus `montages/` and one subject-specific `nirs/` directory per subject. `montages/` contains `channels.json`, `m0146e8b48445a619_channels.tsv`, and `m0146e8b48445a619_optodes.tsv`. The `sub-M01S1` derivative directory contains:
 
 ```text
-derivatives/fnirs-montage/sub-*/nirs/sub-*_space-fsaverage_coordsystem.json
-derivatives/fnirs-montage/sub-*/nirs/sub-*_space-fsaverage_optodes.tsv
+derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_coordsystem.json
+derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_optodes.tsv
 ```
 
 `derivatives/neuralreport/` contains exactly `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
