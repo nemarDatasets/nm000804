@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "fNIRS hyperscanning recordings from mother-child dyads performing cooperative and individual problem-solving tasks, accompanying a methods guide for parent-child hyperscanning data processing and analysis. The dataset contains 40 raw continuous-wave fNIRS recordings (20 dyads, children aged 5-6 years) acquired with a NIRx NIRScout system, converted to BIDS-NIRS in SNIRF format with event markers and template optode positions.",
-  "methods_description": "Continuous-wave fNIRS (NIRx NIRScout 16x24, wavelengths 760 and 850 nm, 7.8125 Hz sampling) was recorded simultaneously from mother and child during a cooperative versus individual problem-solving task. NIRx exports were converted to SNIRF 1.1 without filtering or resampling, with events taken from header markers and optode positions from probeInfo files.",
+  "description": "This dataset contains fNIRS hyperscanning recordings from mother-child dyads (children aged 5-6 years) during cooperative versus individual problem solving. It accompanies a methods guide to parent-child fNIRS hyperscanning data processing and analysis, and provides an example dataset of 20 dyads (40 recordings). The data are raw continuous-wave NIRx recordings converted to BIDS-NIRS (SNIRF) with template optode positions.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system at 7.8125 Hz using wavelengths of 760 and 850 nm, with 8 sources and 8 detectors per participant. Each dyad member was recorded simultaneously during a cooperative and an individual problem-solving task, with event markers stored in the headers. Recordings were converted from NIRx format to SNIRF 1.1 without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,13 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "cooperative problem solving"
+      "term": "cooperation"
     },
     {
-      "term": "social interaction"
+      "term": "problem solving"
     },
     {
-      "term": "SNIRF"
+      "term": "developmental neuroscience"
     }
   ],
   "related_identifiers": [
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "bd6e8938bc02fc249a1192fd5d0ac43cba4ed404ad793bb45b5ee546f1f2fe74"
+  "source_hash": "192742eac35611f5db2df6abda1a3b094e2ad1f0f67c0060fa7c71f06757b20e"
 }
