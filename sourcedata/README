@@ -1,0 +1,14 @@
+# sourcedata of this NEMAR deposit
+
+## osf_wspz4/: upstream release manifest and screening log (source binaries omitted)
+
+- Source: osf osf:wspz4, DOI https://doi.org/10.17605/osf.io/wspz4 (Version 1), URL https://osf.io/wspz4
+- Title (repository metadata): A Guide to Parent-Child fNIRS Hyperscanning Data Analysis
+- Retrieved: 2026-11-04T01:25:39Z from the OSF API with SHA-256 repository checksum verification.
+- Licence stated by the source: CC-BY-4.0 (https://creativecommons.org/licenses/by/4.0/legalcode); see LICENCE-source.txt.
+- Retained in this BIDS repository: `osf_wspz4/MANIFEST.tsv` (path, byte size, and checksums of the upstream files at retrieval) and `osf_wspz4/EXCLUDED.tsv`.
+- Omitted from this BIDS repository: the upstream raw archive (`Data/rawData/rawData.zip`), preprocessed MATLAB outputs (`Data/procData/*.mat`, `*.csv`, `MCARE.SD`), figure TIFF images (`Plots/*.tif`, `*.TIF`), analysis scripts (`MATLAB scripts/*.m`, `R scripts/*`), and `sourcedata/subject_map.tsv`. All original upstream files remain available at https://doi.org/10.17605/osf.io/wspz4.
+
+## paper/
+
+- `10.3390_s21124075.txt`: plain-text extract of A Guide to Parent-Child fNIRS Hyperscanning Data Processing and Analysis (https://doi.org/10.3390/s21124075), CC-BY; licence statement and source in `paper/LICENSE.txt`. The PDF is not included in this repository.

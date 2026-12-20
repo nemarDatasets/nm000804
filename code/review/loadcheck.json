@@ -1,0 +1,1139 @@
+{
+ "id": "osf_wspz4",
+ "n_files": 40,
+ "checked": 40,
+ "files": [
+  {
+   "file": "sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 01"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 12589,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2532019
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M01S2/nirs/sub-M01S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 01"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 12589,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3646488
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M02S1/nirs/sub-M02S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 02"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12105,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.29362370000000004
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M02S2/nirs/sub-M02S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 02"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12105,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2992127
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M04S1/nirs/sub-M04S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 04"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 13098,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.38746175
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M04S2/nirs/sub-M04S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 04"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 13098,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.33427075
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M05S1/nirs/sub-M05S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 05"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11370,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23835075
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M05S2/nirs/sub-M05S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 05"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11370,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3389113
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M06S1/nirs/sub-M06S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 06"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12550,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28790554999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M06S2/nirs/sub-M06S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 06"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12550,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3749738
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M07S1/nirs/sub-M07S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 07"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11693,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.4362083
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M07S2/nirs/sub-M07S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 07"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11693,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28052710000000003
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M08S1/nirs/sub-M08S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 08"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 13120,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24926084999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M08S2/nirs/sub-M08S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 08"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 13120,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.41740215
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M09S1/nirs/sub-M09S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 09"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 15078,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26491895
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M09S2/nirs/sub-M09S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 09"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 15078,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3417419
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M10S1/nirs/sub-M10S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 10"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11678,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.28990325
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M10S2/nirs/sub-M10S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 10"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11678,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26936775
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M11S1/nirs/sub-M11S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 11"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11299,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19083329999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M11S2/nirs/sub-M11S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 11"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11299,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.40774765
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M13S1/nirs/sub-M13S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 13"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11461,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.22438845000000002
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M13S2/nirs/sub-M13S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 13"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11461,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.24935605
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M14S1/nirs/sub-M14S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 14"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12726,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3437122
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M14S2/nirs/sub-M14S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 14"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12726,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2617712
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M15S1/nirs/sub-M15S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 15"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11506,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31342585
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M15S2/nirs/sub-M15S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 15"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11506,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25977815
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M16S1/nirs/sub-M16S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 16"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11384,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.26135065
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M16S2/nirs/sub-M16S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 16"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000001,
+   "n_times": 11384,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.1645315
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M17S1/nirs/sub-M17S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 17"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12002,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.19596045
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M17S2/nirs/sub-M17S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 17"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12002,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.15949875
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M18S1/nirs/sub-M18S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 18"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12114,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.3370832
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M18S2/nirs/sub-M18S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 18"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12114,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.30344105
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M20S1/nirs/sub-M20S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 20"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000002,
+   "n_times": 13156,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.31046949999999995
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M20S2/nirs/sub-M20S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 20"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.812500000000002,
+   "n_times": 13156,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.27639215
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M22S1/nirs/sub-M22S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 22"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12266,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.21206045
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M22S2/nirs/sub-M22S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 22"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 12266,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.23747764999999998
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M23S1/nirs/sub-M23S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 23"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11741,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.25675545
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M23S2/nirs/sub-M23S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 23"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 11741,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2465823
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M24S1/nirs/sub-M24S1_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 24"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 13767,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2989964
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  },
+  {
+   "file": "sub-M24S2/nirs/sub-M24S2_task-problemsolving_nirs.snirf",
+   "warnings": [
+    "Extraction of measurement date from SNIRF file failed. The date is being set to January 1st, 2000, instead of unknownunk",
+    "Unable to map the following column(s) to MNE:\ngroup: 24"
+   ],
+   "n_ch": 32,
+   "types": {
+    "fnirs_cw_amplitude": 32
+   },
+   "n_fnirs": 32,
+   "sfreq": 7.8125,
+   "n_times": 13767,
+   "sidecar_sfreq": 7.8125,
+   "sfreq_match": true,
+   "events_tsv": 16,
+   "annotations": 16,
+   "events_match": true,
+   "finite_frac": 1.0,
+   "median_abs": {
+    "fnirs_cw_amplitude": 0.2916443
+   },
+   "wavelengths": [
+    760.0,
+    850.0
+   ],
+   "problems": []
+  }
+ ],
+ "n_bad": 0,
+ "types_total": {
+  "fnirs_cw_amplitude": 1280
+ },
+ "sfreqs": [
+  7.8125,
+  7.812500000000001,
+  7.812500000000002
+ ],
+ "annotations_total": 640,
+ "verdict": "LOAD_OK",
+ "seconds": 9.0
+}

@@ -1,0 +1,17 @@
+name	type	x	y	z	template_x	template_y	template_z
+S1	source	189.0511	60.3442	175.6417	n/a	n/a	n/a
+S2	source	165.6086	76.981	222.8628	n/a	n/a	n/a
+S3	source	94.4462	45.9647	195.6385	n/a	n/a	n/a
+S4	source	71.6564	77.035	202.3044	n/a	n/a	n/a
+S5	source	211.4122	145.4343	171.7484	n/a	n/a	n/a
+S6	source	196.257	182.6354	201.7991	n/a	n/a	n/a
+S7	source	52.8277	149.6904	204.2863	n/a	n/a	n/a
+S8	source	49.1629	172.9232	164.5769	n/a	n/a	n/a
+D1	detector	172.5702	50.6918	194.2128	n/a	n/a	n/a
+D2	detector	187.385	80.0814	202.7629	n/a	n/a	n/a
+D3	detector	73.5321	55.9799	175.5251	n/a	n/a	n/a
+D4	detector	96.7227	69.9946	221.5813	n/a	n/a	n/a
+D5	detector	200.5779	149.1175	206.9683	n/a	n/a	n/a
+D6	detector	209.7009	173.3178	169.7552	n/a	n/a	n/a
+D7	detector	45.2644	143.6733	162.6117	n/a	n/a	n/a
+D8	detector	56.683	178.4487	196.218	n/a	n/a	n/a

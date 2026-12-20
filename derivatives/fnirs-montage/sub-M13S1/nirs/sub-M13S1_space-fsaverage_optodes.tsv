@@ -1,0 +1,17 @@
+name	type	x	y	z	nearest_1005	nearest_1005_mm	provenance_tier
+S1	source	-57.78	50.33	31.62	F5h	1.6	T6-heuristic
+S2	source	-45.60	50.17	54.35	F3h	7.8	T6-heuristic
+S3	source	36.09	69.06	45.09	AFF4h	3.8	T6-heuristic
+S4	source	63.77	39.98	37.62	FFC6h	4.6	T6-heuristic
+S5	source	-82.91	-36.84	17.34	TTP7h	9.2	T6-heuristic
+S6	source	-68.93	-78.35	40.01	P5h	7.8	T6-heuristic
+S7	source	82.65	-36.54	27.29	CCP6	8.2	T6-heuristic
+S8	source	79.50	-59.25	19.03	TPP8h	6.3	T6-heuristic
+D1	detector	-43.14	61.63	43.72	F3	11.2	T6-heuristic
+D2	detector	-63.46	36.10	38.68	FFC5h	3.1	T6-heuristic
+D3	detector	55.28	56.07	31.66	F6h	6.9	T6-heuristic
+D4	detector	39.87	58.50	55.65	F4h	5.1	T6-heuristic
+D5	detector	-82.43	-38.16	32.23	CCP5	8.3	T6-heuristic
+D6	detector	-79.02	-59.97	25.55	CPP5	7.5	T6-heuristic
+D7	detector	83.42	-35.23	11.13	TTP8h	6.0	T6-heuristic
+D8	detector	75.18	-73.04	32.61	P6	9.0	T6-heuristic

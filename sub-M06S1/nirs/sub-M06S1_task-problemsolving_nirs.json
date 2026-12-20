@@ -1,0 +1,12 @@
+{
+  "TaskName": "problemsolving",
+  "SamplingFrequency": 7.8125,
+  "NIRSChannelCount": 32,
+  "NIRSSourceOptodeCount": 8,
+  "NIRSDetectorOptodeCount": 8,
+  "RecordingDuration": 1606.4,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScout 16x24",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, over bilateral dorsolateral prefrontal cortex, bilateral temporo-parietal junction (see README)"
+}

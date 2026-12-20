@@ -1,0 +1,44 @@
+{
+ "id": "osf_wspz4",
+ "cid": "osf:wspz4",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1121,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 760,
+   "warning:JSON_KEY_RECOMMENDED": 361
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 40,
+  "ok": 40,
+  "data_exact": 40,
+  "n_times_ok": 40,
+  "time_equal": 40,
+  "mne_ok": 40
+ },
+ "events": {
+  "expected": 640,
+  "tsv": 640,
+  "src_stim_rows": 640,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 246,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 246,
+ "bytes": 134518484,
+ "subjects": 40,
+ "hours": 17.543,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

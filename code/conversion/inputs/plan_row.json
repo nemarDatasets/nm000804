@@ -1,0 +1,18 @@
+{
+ "id": "osf_wspz4",
+ "cid": "osf:wspz4",
+ "decision": "convert",
+ "reason": "",
+ "family": "homer_nirs",
+ "fam_order": "2",
+ "hours": "8.77",
+ "participants": "20",
+ "format": "nirs; nirx",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "3.36",
+ "n_files": "166",
+ "bids_compliant": "no",
+ "local_path": "<PATH_TO_DATA>",
+ "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis"
+}

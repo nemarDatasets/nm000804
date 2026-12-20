@@ -1,0 +1,53 @@
+{
+  "NIRSCoordinateSystem": "fsaverage",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's talairach.xfm is the identity, so these are also MNI305 coordinates; MNI152 coordinates reported by a source were used as reported (MNI152 and MNI305 differ by a few millimetres).",
+  "NIRSCoordinateProcessingDescription": "T6: source probe file sourcedata/osf_wspz4/Data/procData/00_settings/MCARE.SD (40 of 40 files read agree): Homer SD.SrcPos/DetPos, SpatialUnit cm; physical scale (SpatialUnit cm); rigid placement (native axes; native origin moved to the head centre; median scalp distance 15.8 mm, as is 19.3 mm), then each optode projected radially onto the fsaverage scalp (median move 16.6 mm)",
+  "ProvenanceTier": "T6",
+  "Heuristic": true,
+  "MontageID": "m0146e8b48445a619",
+  "MontageChannels": "montages/m0146e8b48445a619_channels.tsv",
+  "RecordingsDescribed": 1,
+  "MontagesAmongRecordings": 1,
+  "SourceOptodesFile": "sub-M15S1/nirs/sub-M15S1_optodes.tsv",
+  "SourceCoordsystemFile": "sub-M15S1/nirs/sub-M15S1_coordsystem.json",
+  "SourceNIRSCoordinateSystem": "Other",
+  "SourceRecording": "sub-M09S1/nirs/sub-M09S1_task-problemsolving_nirs.snirf",
+  "TransformRecordingUnitsToFsaverageMm": [
+    [
+      10.0,
+      0.0,
+      0.0,
+      0.819436
+    ],
+    [
+      0.0,
+      10.0,
+      0.0,
+      -16.229244
+    ],
+    [
+      0.0,
+      0.0,
+      10.0,
+      -1.164032
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "TransformNote": "4x4 affine from the coordinates as stored in the SNIRF probe (T6: the source probe file), before LengthUnit, to fsaverage mm; followed by a radial projection of each optode onto the fsaverage scalp",
+  "UnitCheck": {
+    "status": "declared",
+    "multiplier": 1.0,
+    "near_median_mm": 29.956,
+    "median_mm": 33.286,
+    "frac_short": 0.0
+  },
+  "SdDistanceProvenance": "source probe file positions, SpatialUnit cm",
+  "FitRMSmm": 15.770663771543475,
+  "GeneratedBy": "geomd0_v22"
+}

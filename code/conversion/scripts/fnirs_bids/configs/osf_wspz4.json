@@ -1,0 +1,23 @@
+{
+ "formats": [
+  "nirx"
+ ],
+ "include_regex": "rawData\\.zip!MCARE_\\d+/Subject[12]/",
+ "task": "problemsolving",
+ "subjects_expected": 40,
+ "subjects_evidence": "rawData.zip holds MCARE_NN/Subject1 and MCARE_NN/Subject2 NIRx sets for 20 dyads (hdr Subject=1/2, distinct signals); CARE_Pipeline.m loads both as sub1/sub2; paper: 20 dyads",
+ "not_converted_note": "The 6 .nirs files in the release are Homer2 toolbox sample/test data inside MATLAB scripts/toolboxes.zip, not study recordings. Preprocessed data (Data/procData) and analysis scripts are not converted.",
+ "known_gaps": [
+  "each recording is one member of a parent-child dyad recorded in hyperscanning (NIRx Subject1/Subject2 folders); which member is the parent or the child is not stated in the recording files",
+  "trigger codes: per the release script CARE_getTrl.m, marker 1 = collaboration and marker 2 = individual problem solving (analysed as 120 s blocks); codes 3, 5 and 7 are not documented in the release",
+  "optode positions exist in the source NIRx probeInfo.mat files (NIRSite template head) and were not converted"
+ ],
+ "participants_note": [
+  "Paper text on participants (scope as stated in the paper): \"We provide an example dataset of 20 dyads assessed during a cooperative versus individual problem-solving task\"",
+  "Paper text on age (children only): \"The children were 5–6 years of age (M = 5 years; 3 months;\"",
+  "Labels are M<dyad>S<member>: dyad number and NIRx Subject folder (1 or 2) of the release; the group column is the dyad number."
+ ],
+ "subject_regex": "(M)CARE_(\\d+)/(S)ubject([12])/",
+ "group_regex": "MCARE_(\\d+)/Subject[12]/",
+ "enumerate_nirx": true
+}

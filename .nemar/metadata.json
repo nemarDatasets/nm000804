@@ -1,0 +1,89 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
+  "description": "This dataset contains fNIRS hyperscanning recordings from 20 mother-child dyads (40 participants; children aged 5-6 years) during cooperative versus individual problem solving. It accompanies a methods guide for parent-child fNIRS hyperscanning data processing and analysis. Raw continuous-wave NIRx recordings were converted to BIDS-NIRS (SNIRF 1.1) with template optode positions and event markers.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 system at 7.8125 Hz using wavelengths of 760 and 850 nm, with 8 sources and 8 detectors per participant. Mother and child were recorded simultaneously during a cooperative versus individual problem-solving task. NIRx exports were converted to SNIRF without filtering or resampling, and events were taken from the header marker tables.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "authors": {
+    "Trinh Nguyen": {
+      "orcid": "0000-0003-0420-2147"
+    },
+    "Pascal Vrticka": {
+      "orcid": "0000-0002-8920-5509"
+    },
+    "Stefanie Hoehl": {
+      "orcid": "0000-0003-0472-0374"
+    }
+  },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "hyperscanning"
+    },
+    {
+      "term": "parent-child interaction"
+    },
+    {
+      "term": "cooperation"
+    },
+    {
+      "term": "Problem Solving",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D011340"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.17605/osf.io/wspz4",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.3390/s21124075",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000804",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000804",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Max Planck Society"
+    }
+  ],
+  "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "sizes": [
+    "3.16 GB (244 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".py",
+    ".sh",
+    ".snirf",
+    ".tsv",
+    ".txt",
+    ".yml"
+  ],
+  "source_hash": "8d3e3be953d9132a202328cede256b0a0d75c5f8ebe343f2506de7992196def3"
+}
