@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "Raw continuous-wave fNIRS recordings from 40 parent-child dyad members performing cooperative and individual problem-solving tasks. The data were acquired with a NIRx NIRScout system (760 and 850 nm, 32 channels, 7.8125 Hz) and converted to BIDS-NIRS in SNIRF format. It accompanies a guide to hyperscanning data processing and analysis.",
-  "methods_description": "Recordings were made with a NIRx NIRScout 16x24 continuous-wave fNIRS device at 760 and 850 nm, sampled at 7.8125 Hz over 32 channels per recording. The task was parent-child problem solving. Data were stored as SNIRF 1.1 and converted to BIDS-NIRS.",
+  "description": "Raw continuous-wave fNIRS recordings from parent-child dyads performing cooperative and individual problem-solving tasks, collected for hyperscanning research. The dataset includes 40 SNIRF recordings acquired with a NIRx NIRScout system (760 and 850 nm) and is organized in BIDS-NIRS format. It accompanies a guide to processing and analyzing parent-child fNIRS hyperscanning data.",
+  "methods_description": "Recordings were acquired with a NIRx NIRScout 16x24 continuous-wave fNIRS device at 7.8125 Hz using wavelengths of 760 nm and 850 nm, with 32 channels per recording. Each subject has one problem-solving task recording stored in SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,13 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "problem solving"
+      "term": "cooperative problem solving"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
     },
     {
-      "term": "SNIRF"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "0dc1c1a86699f6c6e7c4533b767a0f73891b416e5e2f64f1e1d75acf9e2ff49f"
+  "source_hash": "de84c8ba270322de57eaab14d1c2b524ac1920f91de9bbeb24d702d100fd6a2d"
 }
