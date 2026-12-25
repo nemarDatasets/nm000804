@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "Raw continuous-wave fNIRS recordings from parent-child dyads performing cooperative and individual problem-solving tasks, collected for hyperscanning research. The dataset includes 40 SNIRF recordings acquired with a NIRx NIRScout system (760 and 850 nm) and is organized in BIDS-NIRS format. It accompanies a guide to processing and analyzing parent-child fNIRS hyperscanning data.",
-  "methods_description": "Recordings were acquired with a NIRx NIRScout 16x24 continuous-wave fNIRS device at 7.8125 Hz using wavelengths of 760 nm and 850 nm, with 32 channels per recording. Each subject has one problem-solving task recording stored in SNIRF 1.1.",
+  "description": "Raw continuous-wave fNIRS recordings from 40 subjects in parent-child dyads performing cooperative and individual problem-solving tasks. Data were acquired with a NIRx NIRScout 16x24 system (760 and 850 nm) at 7.8125 Hz with 32 channels per recording. The dataset accompanies a guide to fNIRS hyperscanning data processing and analysis and is provided in BIDS-NIRS format with SNIRF files.",
+  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 device using wavelengths of 760 and 850 nm, a sampling rate of 7.8125 Hz, and 32 channels per recording. Parent-child dyads performed a problem-solving task, and raw intensity signals are stored in SNIRF 1.1.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,7 +28,7 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "cooperative problem solving"
+      "term": "problem solving"
     },
     {
       "term": "near-infrared spectroscopy"
@@ -83,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "de84c8ba270322de57eaab14d1c2b524ac1920f91de9bbeb24d702d100fd6a2d"
+  "source_hash": "b18dd732a37403bc7a1e6a17f88c1045a0b552a0b2fd8705bb98c3e9c1b6ae6a"
 }
