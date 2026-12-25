@@ -1,9 +1,0 @@
-Paper: A Guide to Parent-Child fNIRS Hyperscanning Data Processing and Analysis
-DOI: https://doi.org/10.3390/s21124075
-Journal / year: Sensors 2021
-File: 10.3390_s21124075.pdf (sha256 863105d84045f899aa72626ff45738f3ddf15d88a2cb6a2f8e00df1f7fcb1d13, 3655176 bytes)
-Downloaded from: https://pmc-oa-opendata.s3.amazonaws.com/PMC8231828.1/PMC8231828.1.pdf (final URL https://pmc-oa-opendata.s3.amazonaws.com/PMC8231828.1/PMC8231828.1.pdf)
-Version: publishedVersion (PMC)
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: NCBI PMC Article Datasets on AWS, metadata s3://pmc-oa-opendata/PMC8231828.1/PMC8231828.1.json field "license_code" = 'CC BY' (is_pmc_openaccess true); retrieved 2026-11-05T11:30:47Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

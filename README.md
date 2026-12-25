@@ -1,5 +1,7 @@
 # A Guide to Parent-Child fNIRS Hyperscanning Data Analysis
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 The H1 is the `dataset_description.json` `Name`, verbatim: **A Guide to Parent-Child fNIRS Hyperscanning Data Analysis**.
 
 NEMAR BIDS-NIRS dataset, converted from OSF `10.17605/osf.io/wspz4` (Version 1). The deposit contains raw continuous-wave fNIRS recordings for parent-child dyads performing cooperative and individual problem solving.
