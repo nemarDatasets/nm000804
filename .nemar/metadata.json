@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "Raw continuous-wave fNIRS recordings from 40 subjects in parent-child dyads performing cooperative and individual problem-solving tasks. Data were acquired with a NIRx NIRScout 16x24 system (760 and 850 nm) at 7.8125 Hz with 32 channels per recording. The dataset accompanies a guide to fNIRS hyperscanning data processing and analysis and is provided in BIDS-NIRS format with SNIRF files.",
-  "methods_description": "Continuous-wave fNIRS was recorded with a NIRx NIRScout 16x24 device using wavelengths of 760 and 850 nm, a sampling rate of 7.8125 Hz, and 32 channels per recording. Parent-child dyads performed a problem-solving task, and raw intensity signals are stored in SNIRF 1.1.",
+  "description": "Raw BIDS-NIRS dataset of simultaneous fNIRS recordings from 20 mother–child dyads (40 participants) who solved problems together and individually. Data were recorded with a NIRx NIRScout system over bilateral dorsolateral prefrontal and temporoparietal areas, at 7.8125 Hz and two wavelengths (760 and 850 nm). The dataset accompanies a guide to parent-child fNIRS hyperscanning data processing and analysis.",
+  "methods_description": "Continuous-wave fNIRS was recorded simultaneously from mother and child using a NIRScout system with 16 sources and 16 detectors shared across the dyad. Each participant had eight sources and eight detectors, giving 16 source–detector pairs and 32 intensity channels at 760 and 850 nm, sampled at 7.8125 Hz. Participants solved problems in collaborative and individual conditions, and markers were stored as events. Optode positions follow a template cap layout, and individual head positions were not digitized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,10 +31,12 @@
       "term": "problem solving"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "prefrontal cortex"
     },
     {
-      "term": "BIDS-NIRS"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b18dd732a37403bc7a1e6a17f88c1045a0b552a0b2fd8705bb98c3e9c1b6ae6a"
+  "source_hash": "7b5a1177428c585899ec4a99cdd82630c31e5bf36588202744657ff28f9d56c4"
 }
