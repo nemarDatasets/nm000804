@@ -1,3 +1,7 @@
+1.0.23	2026-12-26
+  - Documented the OSF raw archive version and omissions, corrected the file inventory and explained device and channel counts.
+  - Defined dyad groups and condition codes, removed unrelated repository references from code and generalized computing environment labels in the quality report.
+
 1.0.22	2026-12-20
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
 	- Scrubbed workstation, worker, and internal pipeline identifiers from code/ and sourcedata/ without deleting repository content; refreshed the root truth files and official NEMAR LICENSE.

@@ -1,72 +1,31 @@
 # A Guide to Parent-Child fNIRS Hyperscanning Data Analysis
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+This raw BIDS-NIRS dataset contains simultaneous fNIRS recordings from 20 mother–child dyads solving problems together and individually. Each of the 40 participants has one continuous SNIRF recording.
 
-The H1 is the `dataset_description.json` `Name`, verbatim: **A Guide to Parent-Child fNIRS Hyperscanning Data Analysis**.
+## Source
 
-NEMAR BIDS-NIRS dataset, converted from OSF `10.17605/osf.io/wspz4` (Version 1). The deposit contains raw continuous-wave fNIRS recordings for parent-child dyads performing cooperative and individual problem solving.
+Trinh Nguyen, Pascal Vrticka and Stefanie Hoehl released the data on OSF at https://osf.io/wspz4 (DOI [10.17605/osf.io/wspz4](https://doi.org/10.17605/osf.io/wspz4)). The source version is file version 1 of `Data/rawData/rawData.zip` (SHA-256 `46edb4a676c37c119469d71e7558990f85b283493880877514c298caed7c71f4`). The license is CC-BY-4.0, reproduced in `LICENSE`. Please cite the OSF release and the [methods article](https://doi.org/10.3390/s21124075).
 
-## Dataset facts
+## Conversion scope
 
-- Subjects: 40. The subject IDs listed in `participants.tsv` span `sub-M01S1`–`sub-M24S2` (40 IDs total).
-- Sessions: 0; there are no `ses-*` entities.
-- Recordings: 40 SNIRF recordings, one per subject, all with task label `task-problemsolving`.
-- Channels: 32 per recording, as specified by each `*_channels.tsv`.
-- Sampling: 7.81 Hz (exact sidecar value 7.8125 Hz) for every recording, as specified by each `*_nirs.json`.
-- Device: NIRx Medizintechnik GmbH NIRScout 16x24; wavelengths 760 nm and 850 nm.
-- Signal: raw continuous-wave intensity preserved in SNIRF 1.1.
-- License: CC-BY-4.0. See `LICENSE`.
-- Dataset version: 1.0.22.
+The conversion covers both NIRx streams for all 20 dyads in the example archive. The larger study, processed data, toolbox examples, plots and upstream analysis packages are outside this release. The original archive and native NIRx headers are omitted, so their acquisition dates and workstation paths are absent from the recording tree. The intensity samples remain at the acquisition rate of 7.8125 Hz.
 
-## Per-recording metadata
+## Participants and events
 
-All 40 subjects listed in `participants.tsv` (spanning `sub-M01S1`–`sub-M24S2`) have exactly one `task-problemsolving` recording. Each recording's `*_channels.tsv` has exactly 32 data rows; its matching `*_nirs.json` reports `NIRSChannelCount: 32` and the exact `SamplingFrequency: 7.8125` Hz (7.81 Hz rounded to two decimals). There are no session directories.
+The `group` column in `participants.tsv` pairs the two participants in each dyad. The S1 and S2 suffixes distinguish recording streams without assigning mother or child roles. There are no separate sessions.
 
-## Source, derivatives, and code
+`task-problemsolving` covers both conditions. The OSF script `CARE_getTrl.m` uses code 1 for collaboration and code 2 for individual problem solving, with 120-second analysis windows. The 640 event rows preserve marker onsets. Codes 3, 5 and 7 retain their numeric values without a condition assignment.
 
-- `sourcedata/` contains the pinned source-release manifest, screening record, source license notes, and associated paper text.
-- `derivatives/fnirs-montage/` contains montage derivative metadata and optode tables.
-- `derivatives/neuralreport/` contains the quality-control report.
-- `code/` contains conversion, processing, QC, review, and paper-match materials.
-- `participants.tsv` and `participants.json` describe the 40 subjects.
-- `CHANGES` records repository changes using tab-separated version/date headers.
+## Acquisition
 
-## Directory layout
+The sidecars retain the NIRx device label NIRScout 16x24. The paper describes a NIRScout 16-16 with 16 sources and 16 detectors shared across a dyad. Each participant has eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. Each of the 16 source–detector pairs contributes two continuous-wave intensity measurements (760 and 850 nm), giving 32 rows in each channels table. Optode coordinates describe a template cap layout. Individual head positions were not digitized.
 
-The layout below lists every repository root item and uses patterns only for the repeated, validated subject trees. Git's internal `.git/` directory is excluded.
+## Ethics
 
-### Root
+Nguyen et al. (2021), Institutional Review Board Statement
 
-The root files are `.bidsignore`, `.gitattributes`, `.gitignore`, `CHANGES`, `LICENSE`, `README.md`, `dataset_description.json`, `participants.json`, `participants.tsv`, and `task-problemsolving_events.json`. The root directories are `.github/`, `.nemar/`, `code/`, `derivatives/`, `sourcedata/`, and the 40 subject directories named by their `sub-M..S..` identifiers.
+> The study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the University of Leipzig (protocol code: amendment to protocol 138/18-ek; date of approval: 9 October 2018).
 
-### Raw recordings
+## Supporting files
 
-Each of the 40 subjects listed in `participants.tsv` has one subject-specific `nirs/` directory; for example, `sub-M01S1/nirs/` contains:
-
-```text
-sub-M01S1/nirs/sub-M01S1_coordsystem.json
-sub-M01S1/nirs/sub-M01S1_optodes.tsv
-sub-M01S1/nirs/sub-M01S1_task-problemsolving_channels.tsv
-sub-M01S1/nirs/sub-M01S1_task-problemsolving_events.tsv
-sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.json
-sub-M01S1/nirs/sub-M01S1_task-problemsolving_nirs.snirf
-```
-
-### Derivatives
-
-`derivatives/fnirs-montage/` contains the exact root files `README.md`, `dataset_description.json`, `montage_recordings.tsv`, and `montages.tsv`, plus `montages/` and one subject-specific `nirs/` directory per subject. `montages/` contains `channels.json`, `m0146e8b48445a619_channels.tsv`, and `m0146e8b48445a619_optodes.tsv`. The `sub-M01S1` derivative directory contains:
-
-```text
-derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_coordsystem.json
-derivatives/fnirs-montage/sub-M01S1/nirs/sub-M01S1_space-fsaverage_optodes.tsv
-```
-
-`derivatives/neuralreport/` contains exactly `README.md`, `dataset_description.json`, `report.html`, and `summary.json`.
-
-### Source data
-
-`sourcedata/` contains `LICENCE-source.txt`, `README`, `osf_wspz4/EXCLUDED.tsv`, `osf_wspz4/MANIFEST.tsv`, `paper/10.3390_s21124075.txt`, and `paper/LICENSE.txt`.
-
-### Code
-
-`code/` contains `README`, `summary.json`, and the directories `conversion/`, `paper_match/`, `pipeline/`, `processing/`, `qc/`, `review/`, and `track2/`.
+The conversion scripts and historical checks are in `code/`. The template montage is in `derivatives/fnirs-montage/`. The quality report is in `derivatives/neuralreport/report.html`.

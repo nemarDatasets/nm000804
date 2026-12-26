@@ -4,17 +4,17 @@
     "Units": "s"
   },
   "duration": {
-    "Description": "Duration of the event; n/a when the source marks onsets only",
+    "Description": "Event duration. Onset markers have n/a duration. The analysis windows are described in the README.",
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Description": "NIRx trigger code. The condition names follow CARE_getTrl.m in the OSF MATLAB scripts.",
     "Levels": {
-      "1": "meaning not stated in the source",
-      "2": "meaning not stated in the source",
-      "3": "meaning not stated in the source",
-      "5": "meaning not stated in the source",
-      "7": "meaning not stated in the source"
+      "1": "Collaboration",
+      "2": "Individual problem solving",
+      "3": "Trigger retained without a condition assignment",
+      "5": "Trigger retained without a condition assignment",
+      "7": "Trigger retained without a condition assignment"
     }
   },
   "value": {

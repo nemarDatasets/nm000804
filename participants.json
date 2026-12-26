@@ -1,8 +1,8 @@
 {
   "participant_id": {
-    "Description": "BIDS subject label (source code kept when it is a plain code; otherwise replaced by p### to avoid identifying names)"
+    "Description": "BIDS participant label for one member of a dyad. The suffix distinguishes the two recording streams without assigning family roles."
   },
   "group": {
-    "Description": "Group as given in the source"
+    "Description": "Dyad number from the source folder name, shared by the two participants recorded together."
   }
 }

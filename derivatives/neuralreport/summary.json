@@ -213,7 +213,7 @@
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "3 participants, scheduler, fast iteration",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null
@@ -249,8 +249,8 @@
         "config": 0.2252817079424858,
         "runtime": 0.00017580902203917503
       },
-      "slurm_jobs": {},
-      "slurm_queue": {},
+      "scheduler_jobs": {},
+      "scheduler_queue": {},
       "subject_compute": {},
       "extractor_prepare": {},
       "cluster": "auto",
