@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "This dataset provides raw BIDS-NIRS recordings of simultaneous fNIRS hyperscanning from 20 mother-child dyads (40 participants) who solved problems together and individually. Each participant has one continuous SNIRF recording covering bilateral dorsolateral prefrontal and temporoparietal areas, with event markers for collaborative and individual problem-solving conditions. It accompanies a methodological guide to parent-child fNIRS hyperscanning data processing and analysis.",
-  "methods_description": "Data were acquired with a NIRx NIRScout system (16 sources and 16 detectors shared across a dyad) at 7.8125 Hz, with two continuous-wave wavelengths (760 and 850 nm). Each participant had eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. Collaboration and individual problem-solving conditions were marked by event codes with 120-second analysis windows. Optode positions follow a template cap layout and were not individually digitized.",
+  "description": "Raw BIDS-NIRS dataset of simultaneous fNIRS recordings from 20 mother–child dyads (40 participants) who solved problems together and individually. Data were recorded continuously with a NIRx NIRScout system over bilateral dorsolateral prefrontal and temporoparietal regions, and are provided in SNIRF format with event markers for collaborative and individual problem-solving conditions. The dataset accompanies a methodological guide to parent-child fNIRS hyperscanning data processing and analysis.",
+  "methods_description": "Each dyad was recorded simultaneously with a NIRScout system using 16 sources and 16 detectors shared across the dyad. Each participant had eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. This gave 16 source–detector pairs per participant, each measured at 760 and 850 nm with continuous-wave intensity at 7.8125 Hz. Optode positions follow a template cap layout, and individual head positions were not digitized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,16 +28,13 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "mother-child dyads"
-    },
-    {
       "term": "problem solving"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "SNIRF"
     }
   ],
   "related_identifiers": [
@@ -86,5 +83,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "44e89e60e9795345aba01bcc4de7ab5b2a36ab6396aa795a461588d2156be06e"
+  "source_hash": "6f5bec07306df3215ac8ae5a5a1b9a3a349fdc6ac8369562b4ccb8a7c766c6a6"
 }
