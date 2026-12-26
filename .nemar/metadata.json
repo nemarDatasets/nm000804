@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "Raw BIDS-NIRS dataset of simultaneous fNIRS recordings from 20 mother–child dyads (40 participants) who solved problems together and individually. Data were recorded with a NIRx NIRScout system over bilateral dorsolateral prefrontal and temporoparietal areas, at 7.8125 Hz and two wavelengths (760 and 850 nm). The dataset accompanies a guide to parent-child fNIRS hyperscanning data processing and analysis.",
-  "methods_description": "Continuous-wave fNIRS was recorded simultaneously from mother and child using a NIRScout system with 16 sources and 16 detectors shared across the dyad. Each participant had eight sources and eight detectors, giving 16 source–detector pairs and 32 intensity channels at 760 and 850 nm, sampled at 7.8125 Hz. Participants solved problems in collaborative and individual conditions, and markers were stored as events. Optode positions follow a template cap layout, and individual head positions were not digitized.",
+  "description": "This dataset provides raw BIDS-NIRS recordings of simultaneous fNIRS hyperscanning from 20 mother-child dyads (40 participants) who solved problems together and individually. Each participant has one continuous SNIRF recording covering bilateral dorsolateral prefrontal and temporoparietal areas, with event markers for collaborative and individual problem-solving conditions. It accompanies a methodological guide to parent-child fNIRS hyperscanning data processing and analysis.",
+  "methods_description": "Data were acquired with a NIRx NIRScout system (16 sources and 16 detectors shared across a dyad) at 7.8125 Hz, with two continuous-wave wavelengths (760 and 850 nm). Each participant had eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. Collaboration and individual problem-solving conditions were marked by event codes with 120-second analysis windows. Optode positions follow a template cap layout and were not individually digitized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,14 +28,15 @@
       "term": "parent-child interaction"
     },
     {
-      "term": "problem solving"
+      "term": "mother-child dyads"
     },
     {
-      "term": "prefrontal cortex"
+      "term": "problem solving"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
       "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
@@ -85,5 +86,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "7b5a1177428c585899ec4a99cdd82630c31e5bf36588202744657ff28f9d56c4"
+  "source_hash": "44e89e60e9795345aba01bcc4de7ab5b2a36ab6396aa795a461588d2156be06e"
 }
