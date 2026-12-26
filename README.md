@@ -8,7 +8,7 @@ Trinh Nguyen, Pascal Vrticka and Stefanie Hoehl released the data on OSF at http
 
 ## Conversion scope
 
-The conversion covers both NIRx streams for all 20 dyads in the example archive. The larger study, processed data, toolbox examples, plots and upstream analysis packages are outside this release. The original archive and native NIRx headers are omitted, so their acquisition dates and workstation paths are absent from the recording tree. The intensity samples remain at the acquisition rate of 7.8125 Hz.
+The conversion covers both NIRx streams for all 20 dyads in the example archive. The larger study, processed data, toolbox examples, plots and upstream analysis packages are outside this release. The original archive and native NIRx headers are omitted, so their acquisition dates and workstation paths are absent from the recording tree. The intensity samples remain at the acquisition rate of 7.8125 Hz (7.81 Hz rounded).
 
 ## Participants and events
 

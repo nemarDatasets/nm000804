@@ -1,8 +1,8 @@
 # code/ of this NEMAR deposit
 
 - conversion/scripts/: the fnirs_bids converter based on commit c23d9f42a1 (the commit that wrote this tree; GeneratedBy in dataset_description.json), with this dataset's config (conversion/scripts/fnirs_bids/configs/osf_wspz4.json when one was used).
-- conversion/inputs/: the census/plan records the converter reads for this dataset (file list, formats, metadata).
-- conversion/run.sh: historical entry point. Reproduction requires a separate download of the OSF archive and local path configuration.
+- conversion/inputs/: historical planning metadata. The initial count covered one stream per pair. The converter reads both streams from the OSF archive.
+- conversion/run.sh: conversion entry point for a separately downloaded OSF archive. Supply its external root directory and a new output directory. Later metadata and montage edits are separate.
 - pipeline/: gate, load-check, deposit, QC and enrich scripts used by the campaign.
 - review/: the code review of this conversion, its fix verification, gate report, load check and deposit verification.
 - qc/: unit check (units.json) and channel-distribution check (channels.json, recordings.tsv); see qc/README. The PNG plots are not included; they can be regenerated with the conversion code.

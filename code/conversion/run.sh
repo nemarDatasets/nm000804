@@ -1,12 +1,11 @@
 #!/usr/bin/env bash
-# Re-run the BIDS conversion of osf_wspz4 from sourcedata/osf_wspz4/ (converter commit c23d9f42a1).
-# usage: bash code/conversion/run.sh <deposit root (this dataset)> <new output dir> [work dir]
-# Needs python 3.12 with code/conversion/requirements.txt. The converter reads the census record of the release
-# (code/conversion/inputs/); reproduce.py points it at sourcedata/osf_wspz4/ instead of the campaign path
-# (<PATH_TO_DATA>). Archives are staged (extracted) into the work dir. Output is a new BIDS tree; compare with this one.
+# Usage: bash code/conversion/run.sh <external OSF directory> <new output directory> [work directory]
+# Place the pinned archive at Data/rawData/rawData.zip inside the OSF directory.
 set -euo pipefail
-ROOT=$(cd "$1" && pwd); OUT=$2; WORK=${3:-$(mktemp -d)}
-HERE=$ROOT/code/conversion
+HERE=$(cd "$(dirname "$0")" && pwd)
+SOURCE=$(realpath "$1")
+OUT=$(realpath -m "$2")
+WORK=$(realpath -m "${3:-$(mktemp -d)}")
 cd "$HERE/scripts"
-python "$HERE/reproduce.py" --id osf_wspz4 --source "$ROOT/sourcedata/osf_wspz4" --inputs "$HERE/inputs" \
+python3 "$HERE/reproduce.py" --id osf_wspz4 --source "$SOURCE" --inputs "$HERE/inputs" \
   --out "$OUT" --work "$WORK" --config "fnirs_bids/configs/osf_wspz4.json" --commit c23d9f42a1
