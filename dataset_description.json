@@ -34,5 +34,6 @@
   "EthicsApprovals": [
     "The study was conducted according to the guidelines of the Declaration of Helsinki and approved by the Ethics Committee of the University of Leipzig (protocol code: amendment to protocol 138/18-ek; date of approval: 9 October 2018)."
   ],
-  "Version": "1.0.25"
+  "Version": "1.0.25",
+  "DatasetDOI": "10.82901/nemar.nm000804"
 }
