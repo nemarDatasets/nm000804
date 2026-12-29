@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "A Guide to Parent-Child fNIRS Hyperscanning Data Analysis",
-  "description": "Raw BIDS-NIRS dataset of simultaneous fNIRS recordings from 20 mother–child dyads (40 participants) who solved problems together and individually. Data were recorded continuously with a NIRx NIRScout system over bilateral dorsolateral prefrontal and temporoparietal regions, and are provided in SNIRF format with event markers for collaborative and individual problem-solving conditions. The dataset accompanies a methodological guide to parent-child fNIRS hyperscanning data processing and analysis.",
-  "methods_description": "Each dyad was recorded simultaneously with a NIRScout system using 16 sources and 16 detectors shared across the dyad. Each participant had eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. This gave 16 source–detector pairs per participant, each measured at 760 and 850 nm with continuous-wave intensity at 7.8125 Hz. Optode positions follow a template cap layout, and individual head positions were not digitized.",
+  "description": "This dataset contains simultaneous functional near-infrared spectroscopy (fNIRS) recordings from 20 mother–child dyads performing problem-solving tasks together (collaboration) and individually. It supports parent-child hyperscanning analysis, with one continuous SNIRF recording for each of the 40 participants and event markers for the task conditions. The data were converted to BIDS-NIRS from the original OSF release accompanying a methods guide for hyperscanning data processing.",
+  "methods_description": "Data were acquired with a NIRx NIRScout system using 16 sources and 16 detectors shared across each dyad. Each participant had eight sources and eight detectors over bilateral dorsolateral prefrontal and temporoparietal areas. Continuous-wave intensity was measured at 760 and 850 nm at 7.8125 Hz. Optode coordinates follow a template cap layout, and individual head positions were not digitized.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -28,13 +28,15 @@
       "term": "parent-child interaction"
     },
     {
+      "term": "mother-child dyads"
+    },
+    {
       "term": "problem solving"
     },
     {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "SNIRF"
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -70,7 +72,7 @@
     "nirs"
   ],
   "sizes": [
-    "3.16 GB (244 files)"
+    "128 MB (41 files)"
   ],
   "formats": [
     ".html",
@@ -83,5 +85,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "6f5bec07306df3215ac8ae5a5a1b9a3a349fdc6ac8369562b4ccb8a7c766c6a6"
+  "source_hash": "b1c883edae285fc313ac223fd7ab0f946ca54be84bd36e8233cdba80f731368c"
 }
