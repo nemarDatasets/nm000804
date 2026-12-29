@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm000804-blue)](https://doi.org/10.82901/nemar.nm000804)
+
 # A Guide to Parent-Child fNIRS Hyperscanning Data Analysis
 
 This raw BIDS-NIRS dataset contains simultaneous fNIRS recordings from 20 mother–child dyads solving problems together and individually. Each of the 40 participants has one continuous SNIRF recording.
